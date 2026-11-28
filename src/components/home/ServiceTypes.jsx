@@ -27,14 +27,13 @@ const ServiceTypes = ({ types }) => {
   const max = Math.max(...types.map((type) => type.n), 1);
 
   return (
-    <section aria-labelledby="types" className="mt-16">
+    <section aria-labelledby="types" className="my-16">
+      
       <SectionHead
         id="types"
         eyebrow={t("Explore")}
         title={t("Browse by service type")}
-        subtitle={t(
-          "Bars compare each type with the largest one. A bus can list more than one type, so counts overlap."
-        )}
+        subtitle={t("Bars compare each type with the largest one. A bus can list more than one type, so counts overlap.")}
       />
 
       <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-5">

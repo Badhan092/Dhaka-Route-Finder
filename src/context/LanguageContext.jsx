@@ -54,6 +54,83 @@ const translations = {
     "busCard.stops": "{n} Stops",
     "busCard.via": "Via {stops}",
     "View Route": "View Route",
+
+
+    //Step
+    "convenient_badge" : "Easy & Convenient",
+    "convenient_title": "Your Journey, Simplified",
+    "convenient_des": "Finding the right bus in Dhaka doesn't have to be complicated",
+    
+    step_label: "Step",
+
+    step_search_title: "Search your route",
+    step_search_text: "Enter where you're starting and where you want to go. We'll match the right buses from Dhaka's bus network.",
+    step_search_cta: "Find route",
+    step_search_chip1: "Mirpur 10",
+    step_search_chip2: "Motijheel",
+    step_search_chip3: "Direct bus",
+
+    step_compare_title: "Compare your options",
+    step_compare_text: "See bus services, stops and routes side by side, then pick the most convenient option for your trip.",
+    step_compare_cta: "View all buses",
+    step_compare_chip1: "Semi-sitting",
+    step_compare_chip2: "AC",
+    step_compare_chip3: "General",
+
+    step_hubs_title: "Start from a hub stop",
+    step_hubs_text: "See at a glance which buses stop at major interchanges like Paltan, Shahbag, Mirpur 10 and Farmgate.",
+    step_hubs_cta: "View hubs",
+    step_hubs_chip1: "Paltan",
+    step_hubs_chip2: "Shahbag",
+    step_hubs_chip3: "Farmgate",
+    step_hubs_chip4: "Airport",
+
+    step_services_title: "Choose by service type",
+    step_services_text: "Filter by semi-sitting, general, AC, local or circular, and find the bus that suits you.",
+    step_services_cta: "View services",
+    step_services_chip1: "AC service",
+    step_services_chip2: "Local",
+    step_services_chip3: "Circular",
+
+    step_fare_title: "Know the estimated fare",
+    step_fare_text: "Check the BRTA-based approximate fare on every bus, so you know the cost before you travel.",
+    step_fare_cta: "View fares",
+    step_fare_chip1: "৳10 – ৳45",
+    step_fare_chip2: "BRTA rate",
+    step_fare_chip3: "Transparent fare",
+
+    step_save_title: "Save & travel",
+    step_save_text: "Save your favourite buses so you can find them quickly next time and travel with confidence.",
+    step_save_cta: "Saved buses",
+    step_save_chip1: "Save",
+    step_save_chip2: "Quick access",
+    step_save_chip3: "Free",
+
+
+    //How It Works
+    "why_us_badge": "Why Dhaka Bus Finder",
+    "why_us_title": "Everything you need to",
+    "why_us_highlight": "ride with confidence",
+    "why_us_subtitle": "More than a route list: stops, fares, services and hubs in one place.",
+    "why_stops_title": "Every stop, in order",
+    "why_stops_desc": "See the full stop-by-stop path of any bus before you leave home.",
+    "why_fare_title": "Estimated fare",
+    "why_fare_desc": "BRTA-based approximate fares so you know the cost upfront.",
+    "why_lang_title": "Bangla & English",
+    "why_lang_desc": "Switch language anytime. Stop names work in both.",
+    "why_types_title": "Five service types",
+    "why_types_desc": "Compare buses by the kind of service that suits you.",
+    "why_hubs_title": "Major interchange hubs",
+    "why_hubs_desc": "Spot the busiest junctions and which buses meet there.",
+    "why_save_title": "Save your regular buses",
+    "why_save_desc": "Bookmark the routes you use daily for one-tap access.",
+    "why_save_chip": "Saved on your device",
+    "semi_sitting": "Semi-sitting",
+    "general": "General",
+    "ac_service": "AC",
+    "local_service": "Local",
+    "circular": "Circular",
+
   },
   bn: {
     //Header:
@@ -97,33 +174,83 @@ const translations = {
     "trip.findBuses": "বাস খুঁজুন",
     "trip.popularTrips": "পপুলার যাত্রা",
 
+    //Easy & Convient
+    "convenient_badge" : "সহজ ও সুবিধাজনক",
+    "convenient_title": "আপনার যাত্রা,সহজীকৃত",
+    "convenient_des": "ঢাকায় সঠিক বাস খুঁজে বের করা জটিল হতে হবে না।",
+
+    step_label: "ধাপ",
+    step_search_title: "আপনার রুট খুঁজুন",
+    step_search_text: "আপনি কোথা থেকে কোথায় যেতে চান তা লিখুন। আমরা ঢাকার বাস নেটওয়ার্ক থেকে মিলিয়ে সঠিক বাস বের করব।",
+    step_search_cta: "রুট খুঁজুন",
+    step_search_chip1: "মিরপুর ১০",
+    step_search_chip2: "মতিঝিল",
+    step_search_chip3: "সরাসরি বাস",
+
+    step_compare_title: "বিকল্পগুলো তুলনা করুন",
+    step_compare_text: "বাস সার্ভিস, স্টপ ও রুট পাশাপাশি দেখুন। আপনার যাত্রার জন্য সবচেয়ে সুবিধাজনক বিকল্পটি বেছে নিন।",
+    step_compare_cta: "সব বাস দেখুন",
+    step_compare_chip1: "সেমি-সিটিং",
+    step_compare_chip2: "এসি",
+    step_compare_chip3: "সাধারণ",
+
+    step_hubs_title: "হাব স্টপ থেকে শুরু করুন",
+    step_hubs_text: "পল্টন, শাহবাগ, মিরপুর ১০, ফার্মগেটের মতো প্রধান ইন্টারচেঞ্জে কোন কোন বাস থামে তা এক নজরে দেখুন।",
+    step_hubs_cta: "হাব দেখুন",
+    step_hubs_chip1: "পল্টন",
+    step_hubs_chip2: "শাহবাগ",
+    step_hubs_chip3: "ফার্মগেট",
+    step_hubs_chip4: "এয়ারপোর্ট",
+
+    step_services_title: "সার্ভিস ধরন অনুযায়ী বেছে নিন",
+    step_services_text: "সেমি-সিটিং, সাধারণ, এসি, লোকাল বা সার্কুলার, পছন্দ অনুযায়ী ফিল্টার করে আপনার মতো বাস খুঁজে নিন।",
+    step_services_cta: "সার্ভিস দেখুন",
+    step_services_chip1: "এসি সার্ভিস",
+    step_services_chip2: "লোকাল",
+    step_services_chip3: "সার্কুলার",
+
+    step_fare_title: "আনুমানিক ভাড়া জানুন",
+    step_fare_text: "প্রতিটি বাসে বিআরটিএ নির্ধারিত আনুমানিক ভাড়া দেখুন, যাতে যাত্রার আগেই খরচের ধারণা পান।",
+    step_fare_cta: "ভাড়া দেখুন",
+    step_fare_chip1: "৳১০ – ৳৪৫",
+    step_fare_chip2: "বিআরটিএ রেট",
+    step_fare_chip3: "স্বচ্ছ ভাড়া",
+
+    step_save_title: "সংরক্ষণ করুন এবং ভ্রমণ করুন",
+    step_save_text: "পছন্দের বাস সংরক্ষণ করুন, যাতে পরের বার দ্রুত খুঁজে পান এবং নিশ্চিন্তে যাত্রা করতে পারেন।",
+    step_save_cta: "সংরক্ষিত বাস",
+    step_save_chip1: "সংরক্ষণ",
+    step_save_chip2: "দ্রুত অ্যাক্সেস",
+    step_save_chip3: "ফ্রি",
+
     //How It Works:
-    "simple_convenient": "সহজ ও সুবিধাজনক",
-    "Your journey": "আপনার যাত্রা",
-    "simplified": "সহজীকৃত",
-    "finding_right_bus": "ঢাকায় সঠিক বাস খুঁজে বের করা জটিল হতে হবে না।",
-    "three_easy_steps": "তিনটি সহজ ধাপ",
-    "less_confusion": "কম বিভ্রান্তি।",
-    "more_confident_journeys": "আরও আত্মবিশ্বাসী যাত্রা।",
-    "made_for_dhaka_commuters": "ঢাকা যাত্রীদের জন্য তৈরি",
+    "why_us_badge": "কেন ঢাকা বাস ফাইন্ডার",
+    "why_us_title": "আত্মবিশ্বাসে চলার জন্য",
+    "why_us_highlight": "যা যা দরকার",
+    "why_us_subtitle": "শুধু রুটের তালিকা নয়: স্টপ, ভাড়া, সার্ভিস ও হাব, সব এক জায়গায়।",
+    "why_stops_title": "প্রতিটি স্টপ, ক্রমানুসারে",
+    "why_stops_desc": "বাড়ি থেকে বের হওয়ার আগেই যেকোনো বাসের পূর্ণ স্টপ-তালিকা দেখে নিন।",
+    "why_fare_title": "আনুমানিক ভাড়া",
+    "why_fare_desc": "বিআরটিএ ভিত্তিক আনুমানিক ভাড়া, যাতে আগেই খরচ জানতে পারেন।",
+    "why_lang_title": "বাংলা ও ইংরেজি",
+    "why_lang_desc": "যেকোনো সময় ভাষা বদলান। স্টপের নাম দুই ভাষাতেই চলে।",
+    "why_types_title": "পাঁচ ধরনের সার্ভিস",
+    "why_types_desc": "পছন্দের সার্ভিস অনুযায়ী বাস তুলনা করুন।",
+    "why_hubs_title": "প্রধান ইন্টারচেঞ্জ হাব",
+    "why_hubs_desc": "ব্যস্ততম জংশন এবং সেখানে কোন কোন বাস মিলিত হয় তা দেখুন।",
+    "why_save_title": "নিয়মিত বাস সংরক্ষণ করুন",
+    "why_save_desc": "প্রতিদিনের রুট বুকমার্ক করে এক ট্যাপেই খুলুন।",
+    "why_save_chip": "আপনার ডিভাইসে সংরক্ষিত",
+    "semi_sitting": "সেমি-সিটিং",
+    "general": "সাধারণ",
+    "ac_service": "এসি",
+    "local_service": "লোকাল",
+    "circular": "সার্কুলার",
+    "less_confusion": "কম বিভ্রান্তি,",
+    "more_confident_journeys": "বেশি আত্মবিশ্বাসী যাত্রা।",
+    "made_for_dhaka_commuters": "ঢাকার যাত্রীদের জন্য তৈরি",
 
-    //How It Works steps:
-
-    //step 1
-    "Search your route": "আপনার রুট খুঁজুন",
-    "Enter where you're starting and where you want to go. We'll find matching stops from our Dhaka bus network.":"আপনি কোথা থেকে শুরু করছেন এবং কোথায় যেতে চান তা লিখুন। আমরা আমাদের ঢাকা বাস নেটওয়ার্ক থেকে মিলিত স্টপ খুঁজে বের করব।",
-    "Find your starting point": "আপনার শুরু বিন্দু খুঁজুন",
-    
-    //step 2
-    "Compare your options": "আপনার বিকল্পগুলি তুলনা করুন",
-    "Explore buses serving both stops, check the stops along your journey, and discover convenient alternatives.":"উভয় স্টপে পরিবেশন করা বাসগুলি অন্বেষণ করুন, আপনার যাত্রার সাথে সাথে স্টপগুলি পরীক্ষা করুন এবং সুবিধাজনক বিকল্পগুলি আবিষ্কার করুন।",
-    "Choose the best bus": "সেরা বাসটি বেছে নিন",
-    
-    //step 3
-    "Save & travel": "সংরক্ষণ করুন এবং ভ্রমণ করুন",
-    "Open the complete bus route, check your journey details, and bookmark the routes you use regularly.":"সম্পূর্ণ বাস রুটটি খুলুন, আপনার যাত্রার বিবরণ পরীক্ষা করুন এবং আপনি নিয়মিত যে রুটগুলি ব্যবহার করেন তা বুকমার্ক করুন।",
-    "Your journey starts here": "আপনার যাত্রা এখান থেকে শুরু হয়",
-
+  
     //Service Types:
     "Semi-Sitting": "সেমি-সিটিং",
     "Regular": "সাধারণ",
