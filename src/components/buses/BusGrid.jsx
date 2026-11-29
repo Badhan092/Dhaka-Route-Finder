@@ -2,12 +2,7 @@ import BusCard from "@/components/buses/BusCard";
 import EmptyState from "@/components/EmptyState";
 import Pagination from "@/components/buses/Pagination";
 
-export default function BusGrid({
-  buses = [],
-  currentPage,
-  totalPages,
-  filters,
-}) {
+const BusGrid = ({ buses = [], currentPage, totalPages, filters }) => {
   if (!buses.length) {
     return (
       <EmptyState
@@ -19,17 +14,23 @@ export default function BusGrid({
 
   return (
     <>
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <ul className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3">
         {buses.map((bus) => (
-          <BusCard key={bus.slug} bus={bus} />
+          <li key={bus.slug} className="h-full">
+            <BusCard bus={bus} />
+          </li>
         ))}
-      </div>
+      </ul>
 
-      <Pagination
-        currentPage={currentPage}
-        totalPages={totalPages}
-        filters={filters}
-      />
+      <div className="mt-10">
+        <Pagination
+          currentPage={currentPage}
+          totalPages={totalPages}
+          filters={filters}
+        />
+      </div>
     </>
   );
-}
+};
+
+export default BusGrid;
