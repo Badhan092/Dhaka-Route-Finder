@@ -14,7 +14,7 @@ const HubStops = ({ hubs = [] }) => {
   const max = Math.max(...hubs.map((hub) => hub.n), 1);
 
   return (
-    <section aria-labelledby="hubs" className="mt-20">
+    <section aria-labelledby="hubs" className="my-20">
       
       <SectionHead
         id="hubs"

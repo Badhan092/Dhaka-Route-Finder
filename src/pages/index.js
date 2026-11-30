@@ -12,6 +12,7 @@ import ServiceTypes from "@/components/home/ServiceTypes";
 import HubStops from "@/components/hubs/HubStops";
 import Faq from "@/components/home/Faq";
 import CtaBand from "@/components/home/CtaBand";
+import CommuterTips from "@/components/home/CommuterTips";
 
 import BusSearchForm from "@/components/buses/BusSearchForm";
 import BusGrid from "@/components/buses/BusGrid";
@@ -50,16 +51,16 @@ export async function getServerSideProps({ query }) {
 }
 
 const BusDirectoryPage = ({
-  filters,  
-  stops, 
-  isHome, 
-  busesCount, 
-  filteredCount,  
-  pagedBuses,  
-  currentPage,  
-  totalPages, 
-  home,}) => {
-    
+  filters,
+  stops,
+  isHome,
+  busesCount,
+  filteredCount,
+  pagedBuses,
+  currentPage,
+  totalPages,
+  home,
+}) => {
   return (
     <>
       <Head>
@@ -78,12 +79,13 @@ const BusDirectoryPage = ({
         longestStops={home.longestStops}
       />
       <TripPlanner stops={stops} commutes={home.commutes} />
-      <StickyStackedCards /> 
+      <StickyStackedCards />
       <HowItWorks />
       <ServiceTypes types={home.types} />
       <HubStops hubs={home.hubs} />
-
+      <CommuterTips />
       <BusSearchForm filters={filters} stops={stops} isHome={isHome} />
+
       <BusGrid
         buses={pagedBuses}
         currentPage={currentPage}
