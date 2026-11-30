@@ -17,7 +17,16 @@ const HeroBanner = ({ filteredCount }) => {
   const fmt = (n) => (isBn ? convertToBanglaNumber(n) : n);
 
   return (
-    <section className="relative isolate mb-8 overflow-hidden rounded-3xl border border-emerald-900/15 bg-gradient-to-br from-[#f8f3ea] via-[#f2ece3] to-emerald-50 p-6 text-emerald-950 sm:p-10 md:min-h-[320px]">
+    <section 
+    className="
+    relative 
+    isolate 
+    mb-8 
+    overflow-hidden 
+    rounded-2xl border border-emerald-900/15 
+    bg-gradient-to-br from-[#f8f3ea] via-[#f2ece3] to-emerald-50 p-6 text-emerald-950 
+    sm:p-10 md:min-h-[320px]"
+    >
       
       {/* Dhaka City Outline - Right Center */}
       <img

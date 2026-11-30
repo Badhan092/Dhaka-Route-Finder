@@ -7,6 +7,7 @@ import HubCard from "@/components/hubs/HubCard";
 
 
 const HubStops = ({ hubs = [] }) => {
+
   const { t } = useLanguage();
 
   if (!hubs.length) return null;
@@ -20,9 +21,7 @@ const HubStops = ({ hubs = [] }) => {
         id="hubs"
         eyebrow={t("Dhaka transit network")}
         title={t("Where the city connects.")}
-        subtitle={t(
-          "Explore Dhaka's busiest interchange points and discover the bus services connecting different parts of the city."
-        )}
+        subtitle={t("Explore Dhaka's busiest interchange points and discover the bus services connecting different parts of the city.")}
         href="#all-buses"
         hrefLabel={t("Explore all routes")}
       />
