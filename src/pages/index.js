@@ -84,25 +84,26 @@ const BusDirectoryPage = ({
                 commutes={home.commutes}
             />
             <StickyStackedCards/>
+
             <HowItWorks/>
+
             <ServiceTypes types={home.types}/>
+
             <HubStops hubs={home.hubs}/>
+
             <CommuterTips/>
+
             <BusSearchForm
                 filters={filters}
                 stops={stops}
                 isHome={isHome}
             />
-
             <BusGrid
                 buses={pagedBuses}
                 currentPage={currentPage}
                 totalPages={totalPages}
                 filters={filters}
             />
-
-
-
             <Faq/>
             <CtaBand/>
         </>

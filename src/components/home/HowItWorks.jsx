@@ -33,7 +33,11 @@ const HowItWorks = () => {
                 <FareCard t={t}/>
                 <LanguageCard t={t}/>
                 {WIDE_CARDS.map((card) => (
-                    <WideCard key={card.id} card={card} t={t}/>
+                    <WideCard
+                        t={t}
+                        key={card.id}
+                        card={card}
+                    />
                 ))}
             </div>
 

@@ -1,5 +1,4 @@
-
-import {  createContext, useContext, useEffect, useMemo, useRef, useState,} from "react";
+import {createContext, useContext, useEffect, useMemo, useRef, useState,} from "react";
 
 const STORAGE_KEY = "dhaka-bus-finder-language";
 const DEFAULT_LANGUAGE = "en";
@@ -7,419 +6,484 @@ const SUPPORTED_LANGUAGES = ["en", "bn"];
 
 const translations = {
 
-  en:{
+    en: {
 
-    // Header translations:
-    "Dhaka Bus Finder": "Dhaka Bus Finder",
-    "Home": "Home",
-    "Explore": "Explore",
-    "Directory": "Directory",
-    "Saved": "Saved",
-    "Find a Bus": "Find a Bus",
-    "hero.titleBefore": "Navigate",
-    "hero.titleHighlight": "Dhaka",
-    "hero.titleAfter": "with Ease",
-    "hero.description": "From Mirpur to Motijheel, Uttara to Sadarghat, find reliable routes, counters, and stoppages across all local, semi-sitting, and AC services.",
+        // Header translations:
+        "Dhaka Bus Finder": "Dhaka Bus Finder",
+        "Home": "Home",
+        "Explore": "Explore",
+        "Directory": "Directory",
+        "Saved": "Saved",
+        "Find a Bus": "Find a Bus",
+        "hero.titleBefore": "Navigate",
+        "hero.titleHighlight": "Dhaka",
+        "hero.titleAfter": "with Ease",
+        "hero.description": "From Mirpur to Motijheel, Uttara to Sadarghat, find reliable routes, counters, and stoppages across all local, semi-sitting, and AC services.",
 
-    //Network:
-    "network_intelligence": "Network intelligence",
-    "dhaka_at_a_glance": "Dhaka at a glance",
-    "discover_numbers": "Discover the numbers behind Dhaka's connected bus network.",
-    "dataset_overview": "Dataset overview",
+        //Network:
+        "network_intelligence": "Network intelligence",
+        "dhaka_at_a_glance": "Dhaka at a glance",
+        "discover_numbers": "Discover the numbers behind Dhaka's connected bus network.",
+        "dataset_overview": "Dataset overview",
 
-    // Trip Planner:
-    "trip.title": "Plan your trip",
-    "trip.description": "Find the right bus. Discover your route.",
-    "trip.directRoutes": "Direct routes",
-    "trip.findBuses": "Find buses",
-    "trip.popularTrips": "Popular trips",
+        // Trip Planner:
+        "trip.title": "Plan your trip",
+        "trip.description": "Find the right bus. Discover your route.",
+        "trip.directRoutes": "Direct routes",
+        "trip.findBuses": "Find buses",
+        "trip.popularTrips": "Popular trips",
 
-    //How It Works:
-    "simple_convenient": "Simple & convenient",
-    "your_journey": "Your journey",
-    "simplified": "simplified",
-    "finding_right_bus": "Finding the right bus in Dhaka doesn't have to be complicated.",
-    "three_easy_steps": "Three easy steps",
-    "less_confusion": "Less confusion.",
-    "more_confident_journeys": "More confident journeys.",
-    "made_for_dhaka_commuters": "Made for Dhaka commuters",
+        //How It Works:
+        "simple_convenient": "Simple & convenient",
+        "your_journey": "Your journey",
+        "simplified": "simplified",
+        "finding_right_bus": "Finding the right bus in Dhaka doesn't have to be complicated.",
+        "three_easy_steps": "Three easy steps",
+        "less_confusion": "Less confusion.",
+        "more_confident_journeys": "More confident journeys.",
+        "made_for_dhaka_commuters": "Made for Dhaka commuters",
 
-    // BusSearchForm
-    "All buses": "All buses",
-    "buses.browseAll": "Browse all {n} buses, A–Z.",
-    "search.busPlaceholder": "e.g. Alif, Bikash, Achim...",
-    "search.stopPlaceholder": "e.g. Farmgate, Mirpur 10...",
+        // BusSearchForm
+        "All buses": "All buses",
+        "buses.browseAll": "Browse all {n} buses, A–Z.",
+        "search.busPlaceholder": "e.g. Alif, Bikash, Achim...",
+        "search.stopPlaceholder": "e.g. Farmgate, Mirpur 10...",
 
-    // BusCard translations
-    "busCard.stops": "{n} Stops",
-    "busCard.via": "Via {stops}",
-    "View Route": "View Route",
-
-
-    //Step
-    "convenient_badge" : "Easy & Convenient",
-    "convenient_title": "Your Journey, Simplified",
-    "convenient_des": "Finding the right bus in Dhaka doesn't have to be complicated",
-    
-    step_label: "Step",
-
-    step_search_title: "Search your route",
-    step_search_text: "Enter where you're starting and where you want to go. We'll match the right buses from Dhaka's bus network.",
-    step_search_cta: "Find route",
-    step_search_chip1: "Mirpur 10",
-    step_search_chip2: "Motijheel",
-    step_search_chip3: "Direct bus",
-
-    step_compare_title: "Compare your options",
-    step_compare_text: "See bus services, stops and routes side by side, then pick the most convenient option for your trip.",
-    step_compare_cta: "View all buses",
-    step_compare_chip1: "Semi-sitting",
-    step_compare_chip2: "AC",
-    step_compare_chip3: "General",
-
-    step_hubs_title: "Start from a hub stop",
-    step_hubs_text: "See at a glance which buses stop at major interchanges like Paltan, Shahbag, Mirpur 10 and Farmgate.",
-    step_hubs_cta: "View hubs",
-    step_hubs_chip1: "Paltan",
-    step_hubs_chip2: "Shahbag",
-    step_hubs_chip3: "Farmgate",
-    step_hubs_chip4: "Airport",
-
-    step_services_title: "Choose by service type",
-    step_services_text: "Filter by semi-sitting, general, AC, local or circular, and find the bus that suits you.",
-    step_services_cta: "View services",
-    step_services_chip1: "AC service",
-    step_services_chip2: "Local",
-    step_services_chip3: "Circular",
-
-    step_fare_title: "Know the estimated fare",
-    step_fare_text: "Check the BRTA-based approximate fare on every bus, so you know the cost before you travel.",
-    step_fare_cta: "View fares",
-    step_fare_chip1: "৳10 – ৳45",
-    step_fare_chip2: "BRTA rate",
-    step_fare_chip3: "Transparent fare",
-
-    step_save_title: "Save & travel",
-    step_save_text: "Save your favourite buses so you can find them quickly next time and travel with confidence.",
-    step_save_cta: "Saved buses",
-    step_save_chip1: "Save",
-    step_save_chip2: "Quick access",
-    step_save_chip3: "Free",
+        // BusCard translations
+        "busCard.stops": "{n} Stops",
+        "busCard.via": "Via {stops}",
+        "View Route": "View Route",
 
 
-    //How It Works
-    "why_us_badge": "Why Dhaka Bus Finder",
-    "why_us_title": "Everything you need to",
-    "why_us_highlight": "ride with confidence",
-    "why_us_subtitle": "More than a route list: stops, fares, services and hubs in one place.",
-    "why_stops_title": "Every stop, in order",
-    "why_stops_desc": "See the full stop-by-stop path of any bus before you leave home.",
-    "why_fare_title": "Estimated fare",
-    "why_fare_desc": "BRTA-based approximate fares so you know the cost upfront.",
-    "why_lang_title": "Bangla & English",
-    "why_lang_desc": "Switch language anytime. Stop names work in both.",
-    "why_types_title": "Five service types",
-    "why_types_desc": "Compare buses by the kind of service that suits you.",
-    "why_hubs_title": "Major interchange hubs",
-    "why_hubs_desc": "Spot the busiest junctions and which buses meet there.",
-    "why_save_title": "Save your regular buses",
-    "why_save_desc": "Bookmark the routes you use daily for one-tap access.",
-    "why_save_chip": "Saved on your device",
-    "semi_sitting": "Semi-sitting",
-    "general": "General",
-    "ac_service": "AC",
-    "local_service": "Local",
-    "circular": "Circular",
+        //Step
+        "convenient_badge": "Easy & Convenient",
+        "convenient_title": "Your Journey, Simplified",
+        "convenient_des": "Finding the right bus in Dhaka doesn't have to be complicated",
 
-  },
-  bn: {
-    //Header:
-    "Dhaka Bus Finder": "ঢাকা বাস ফাইন্ডার",
-    "Home": "হোম",
-    "Explore": "ঘুরে দেখুন",
-    "Directory": "বাসের তালিকা",
-    "Saved": "সংরক্ষিত",
-    "Find a Bus": "বাস খুঁজুন",
+        step_label: "Step",
 
-    //Hero:
-    "Dhaka City Transit • Dhaka Bus Directory":"ঢাকা সিটি ট্রানজিট • ঢাকা বাস ডিরেক্টরি",
-    "hero.titleBefore": " ",
-    "hero.titleHighlight": "ঢাকার পথ",
-    "hero.titleAfter": "এখন হাতের মুঠোয়",
-    "hero.description":"সঠিক বাস, কাছের কাউন্টার আর পথের প্রতিটি স্টপেজ খুঁজে নিন, লোকাল থেকে এসি, পুরো শহর জুড়ে।",
-    "All DMP Corridors": "সকল ডিএমপি করিডোর",
-    "Verified Stoppages": "যাচাইকৃত বাস স্টপেজ",
-    "Showing": "দেখানো হচ্ছে",
+        step_search_title: "Search your route",
+        step_search_text: "Enter where you're starting and where you want to go. We'll match the right buses from Dhaka's bus network.",
+        step_search_cta: "Find route",
+        step_search_chip1: "Mirpur 10",
+        step_search_chip2: "Motijheel",
+        step_search_chip3: "Direct bus",
 
-    //Homepage:
-    "network_intelligence": "নেটওয়ার্ক ইন্টেলিজেন্স",
-    "dhaka_at_a_glance": "ঢাকা এক দৃষ্টিতে",
-    "discover_numbers": "ঢাকার সংযুক্ত বাস নেটওয়ার্কের পিছনের সংখ্যা খুঁজুন।",
-    "dataset_overview": "ডেটাসেট ওভারভিউ",
+        step_compare_title: "Compare your options",
+        step_compare_text: "See bus services, stops and routes side by side, then pick the most convenient option for your trip.",
+        step_compare_cta: "View all buses",
+        step_compare_chip1: "Semi-sitting",
+        step_compare_chip2: "AC",
+        step_compare_chip3: "General",
 
-    //Stats Strip:
-    "Bus routes": "বাস রুট",
-    "Routes across Dhaka": "ঢাকার মধ্যে রুট",
-    "Distinct stops": "ভিন্ন স্টপ",
-    "Connected locations": "সংযুক্ত স্থান",
-    "Service types": "সার্ভিসের ধরন",
-    "Different bus categories": "বিভিন্ন বাসের ধরন",
-    "Longest route": "সবচেয়ে দীর্ঘ রুট",
-    "Stops on a single route": "একটি রুটে স্টপ",
+        step_hubs_title: "Start from a hub stop",
+        step_hubs_text: "See at a glance which buses stop at major interchanges like Paltan, Shahbag, Mirpur 10 and Farmgate.",
+        step_hubs_cta: "View hubs",
+        step_hubs_chip1: "Paltan",
+        step_hubs_chip2: "Shahbag",
+        step_hubs_chip3: "Farmgate",
+        step_hubs_chip4: "Airport",
 
-    //Trip Planner:
-    "trip.title": "আপনার যাত্রা পরিকল্পনা করুন",
-    "trip.description": "সঠিক বাস খুঁজুন। আপনার রুট আবিষ্কার করুন।",
-    "trip.directRoutes": "সরাসরি রুট",
-    "trip.findBuses": "বাস খুঁজুন",
-    "trip.popularTrips": "পপুলার যাত্রা",
+        step_services_title: "Choose by service type",
+        step_services_text: "Filter by semi-sitting, general, AC, local or circular, and find the bus that suits you.",
+        step_services_cta: "View services",
+        step_services_chip1: "AC service",
+        step_services_chip2: "Local",
+        step_services_chip3: "Circular",
 
-    //Easy & Convient
-    "convenient_badge" : "সহজ ও সুবিধাজনক",
-    "convenient_title": "আপনার যাত্রা,সহজীকৃত",
-    "convenient_des": "ঢাকায় সঠিক বাস খুঁজে বের করা জটিল হতে হবে না।",
+        step_fare_title: "Know the estimated fare",
+        step_fare_text: "Check the BRTA-based approximate fare on every bus, so you know the cost before you travel.",
+        step_fare_cta: "View fares",
+        step_fare_chip1: "৳10 – ৳45",
+        step_fare_chip2: "BRTA rate",
+        step_fare_chip3: "Transparent fare",
 
-    step_label: "ধাপ",
-    step_search_title: "আপনার রুট খুঁজুন",
-    step_search_text: "আপনি কোথা থেকে কোথায় যেতে চান তা লিখুন। আমরা ঢাকার বাস নেটওয়ার্ক থেকে মিলিয়ে সঠিক বাস বের করব।",
-    step_search_cta: "রুট খুঁজুন",
-    step_search_chip1: "মিরপুর ১০",
-    step_search_chip2: "মতিঝিল",
-    step_search_chip3: "সরাসরি বাস",
+        step_save_title: "Save & travel",
+        step_save_text: "Save your favourite buses so you can find them quickly next time and travel with confidence.",
+        step_save_cta: "Saved buses",
+        step_save_chip1: "Save",
+        step_save_chip2: "Quick access",
+        step_save_chip3: "Free",
 
-    step_compare_title: "বিকল্পগুলো তুলনা করুন",
-    step_compare_text: "বাস সার্ভিস, স্টপ ও রুট পাশাপাশি দেখুন। আপনার যাত্রার জন্য সবচেয়ে সুবিধাজনক বিকল্পটি বেছে নিন।",
-    step_compare_cta: "সব বাস দেখুন",
-    step_compare_chip1: "সেমি-সিটিং",
-    step_compare_chip2: "এসি",
-    step_compare_chip3: "সাধারণ",
+        //Commuter Tips
+        "commuter.tips.badge": "Commuter tips",
+        "commuter.tips.title": "Ride smarter in Dhaka",
+        "commuter.tips.description": "Short tips from everyday commuters. Drag or swipe to read them all.",
 
-    step_hubs_title: "হাব স্টপ থেকে শুরু করুন",
-    step_hubs_text: "পল্টন, শাহবাগ, মিরপুর ১০, ফার্মগেটের মতো প্রধান ইন্টারচেঞ্জে কোন কোন বাস থামে তা এক নজরে দেখুন।",
-    step_hubs_cta: "হাব দেখুন",
-    step_hubs_chip1: "পল্টন",
-    step_hubs_chip2: "শাহবাগ",
-    step_hubs_chip3: "ফার্মগেট",
-    step_hubs_chip4: "এয়ারপোর্ট",
+        "commuter.one.tag": "Timing",
+        "commuter.one.title": "Leave before the rush",
+        "commuter.one.text": "Mornings and evenings get crowded. Leave 20–30 minutes early to secure a comfortable seat.",
 
-    step_services_title: "সার্ভিস ধরন অনুযায়ী বেছে নিন",
-    step_services_text: "সেমি-সিটিং, সাধারণ, এসি, লোকাল বা সার্কুলার, পছন্দ অনুযায়ী ফিল্টার করে আপনার মতো বাস খুঁজে নিন।",
-    step_services_cta: "সার্ভিস দেখুন",
-    step_services_chip1: "এসি সার্ভিস",
-    step_services_chip2: "লোকাল",
-    step_services_chip3: "সার্কুলার",
+        "commuter.two.tag": "Route",
+        "commuter.two.title": "Check the stop list first",
+        "commuter.two.text": "Stop names vary. Check the route page to confirm your destination before boarding.",
 
-    step_fare_title: "আনুমানিক ভাড়া জানুন",
-    step_fare_text: "প্রতিটি বাসে বিআরটিএ নির্ধারিত আনুমানিক ভাড়া দেখুন, যাতে যাত্রার আগেই খরচের ধারণা পান।",
-    step_fare_cta: "ভাড়া দেখুন",
-    step_fare_chip1: "৳১০ – ৳৪৫",
-    step_fare_chip2: "বিআরটিএ রেট",
-    step_fare_chip3: "স্বচ্ছ ভাড়া",
+        "commuter.three.tag": "Fare",
+        "commuter.three.title": "Keep small change ready",
+        "commuter.three.text": "Fares depend on distance. Small notes make paying quick and avoid arguments over change.",
 
-    step_save_title: "সংরক্ষণ করুন এবং ভ্রমণ করুন",
-    step_save_text: "পছন্দের বাস সংরক্ষণ করুন, যাতে পরের বার দ্রুত খুঁজে পান এবং নিশ্চিন্তে যাত্রা করতে পারেন।",
-    step_save_cta: "সংরক্ষিত বাস",
-    step_save_chip1: "সংরক্ষণ",
-    step_save_chip2: "দ্রুত অ্যাক্সেস",
-    step_save_chip3: "ফ্রি",
+        "commuter.four.tag": "Onboard",
+        "commuter.four.title": "Tell the helper your stop",
+        "commuter.four.text": "Say your stop name when you board. The helper can call it out before you arrive.",
 
-    //How It Works:
-    "why_us_badge": "কেন ঢাকা বাস ফাইন্ডার",
-    "why_us_title": "আত্মবিশ্বাসে চলার জন্য",
-    "why_us_highlight": "যা যা দরকার",
-    "why_us_subtitle": "শুধু রুটের তালিকা নয়: স্টপ, ভাড়া, সার্ভিস ও হাব, সব এক জায়গায়।",
-    "why_stops_title": "প্রতিটি স্টপ, ক্রমানুসারে",
-    "why_stops_desc": "বাড়ি থেকে বের হওয়ার আগেই যেকোনো বাসের পূর্ণ স্টপ-তালিকা দেখে নিন।",
-    "why_fare_title": "আনুমানিক ভাড়া",
-    "why_fare_desc": "বিআরটিএ ভিত্তিক আনুমানিক ভাড়া, যাতে আগেই খরচ জানতে পারেন।",
-    "why_lang_title": "বাংলা ও ইংরেজি",
-    "why_lang_desc": "যেকোনো সময় ভাষা বদলান। স্টপের নাম দুই ভাষাতেই চলে।",
-    "why_types_title": "পাঁচ ধরনের সার্ভিস",
-    "why_types_desc": "পছন্দের সার্ভিস অনুযায়ী বাস তুলনা করুন।",
-    "why_hubs_title": "প্রধান ইন্টারচেঞ্জ হাব",
-    "why_hubs_desc": "ব্যস্ততম জংশন এবং সেখানে কোন কোন বাস মিলিত হয় তা দেখুন।",
-    "why_save_title": "নিয়মিত বাস সংরক্ষণ করুন",
-    "why_save_desc": "প্রতিদিনের রুট বুকমার্ক করে এক ট্যাপেই খুলুন।",
-    "why_save_chip": "আপনার ডিভাইসে সংরক্ষিত",
-    "semi_sitting": "সেমি-সিটিং",
-    "general": "সাধারণ",
-    "ac_service": "এসি",
-    "local_service": "লোকাল",
-    "circular": "সার্কুলার",
-    "less_confusion": "কম বিভ্রান্তি,",
-    "more_confident_journeys": "বেশি আত্মবিশ্বাসী যাত্রা।",
-    "made_for_dhaka_commuters": "ঢাকার যাত্রীদের জন্য তৈরি",
+        "commuter.five.tag": "Shortcut",
+        "commuter.five.title": "Save the routes you use",
+        "commuter.five.text": "Tap Save on a bus you ride often, so your daily routes are one tap away.",
 
-  
-    //Service Types:
-    "Semi-Sitting": "সেমি-সিটিং",
-    "Regular": "সাধারণ",
-    "AC services": "এসি সার্ভিস",
-    "Local service": "লোকাল সার্ভিস",
-    "Circular": "সার্কুলার",
-    "bus": "বাস",
-    "buses": "বাস",
-    "Browse by service type": "সার্ভিসের ধরন অনুযায়ী খুঁজুন",
-    "Bars compare each type with the largest one. A bus can list more than one type, so counts overlap.": "বারগুলো প্রতিটি ধরনকে সবচেয়ে বড় ধরনের সঙ্গে তুলনা করে। একটি বাস একাধিক ধরনের হতে পারে, তাই সংখ্যাগুলো একে অপরের সঙ্গে মিলে যেতে পারে।",
-
-    //Hub Stops:
-    "Dhaka transit network": "ঢাকার ট্রানজিট নেটওয়ার্ক",
-    "Where the city connects.": "যেখানে শহর এক হয়।",
-    "Explore Dhaka's busiest interchange points and discover the bus services connecting different parts of the city.":"ঢাকার সবচেয়ে ব্যস্ত ইন্টারচেঞ্জ পয়েন্টগুলো দেখুন এবং শহরের বিভিন্ন অংশকে যুক্ত করা বাস সার্ভিস খুঁজে নিন।",
-    "Explore all routes": "সব রুট দেখুন",
-    "Transit hub": "ট্রানজিট হাব",
-    "Major bus interchange": "প্রধান বাস ইন্টারচেঞ্জ",
-    "Serving this location": "এই স্থানে চলাচলকারী",
-    "Available services": "উপলব্ধ সার্ভিস",
-    "Explore buses": "বাস দেখুন",
-    "hubs.ariaLabel": "{name} এ চলাচলকারী {n}টি বাস দেখুন",
-    "hubs.more": "আরও {n}টি",
-
-    //Bus Search Form:
-    "All buses": "সব বাস",
-    "buses.browseAll": "সব বাস দেখুন, বর্ণানুক্রমে।",
-    "Search Bus Name": "বাসের নাম খুঁজুন",
-    "Serves Area / Stop": "এলাকা / স্টপেজ",
-    "Service Type": "সার্ভিসের ধরন",
-    "All service types": "সব ধরনের সার্ভিস",
-    "search.busPlaceholder": "যেমন: আলিফ, বিকাশ, আছিম...",
-    "search.stopPlaceholder": "যেমন: ফার্মগেট, মিরপুর ১০...",
-    "Filter": "ফিল্টার",
-    "Clear": "মুছে ফেলুন",
-
-    //Bus Card:
-    "busCard.stops": "{n}টি স্টপ",
-    "busCard.via": "{stops} হয়ে",
-    "View Route": "রুট দেখুন",
-
-    //Pagination:
-    "Previous": "আগের",
-    "Next": "পরের",
-    "Page {currentPage} of {totalPages}": "{totalPages} পৃষ্ঠার মধ্যে {currentPage}",
-    "Bus directory pagination": "বাসের তালিকার পৃষ্ঠা নেভিগেশন",
-
-    //Bus Route:
-    "Route": "রুট",
-    "Stops": "স্টপ",
-    "Stop": "স্টপ",
-    "Counter": "কাউন্টার",
-    "Stoppage": "স্টপেজ",
-    "Stoppages": "স্টপেজ",
-    "Route map": "রুট মানচিত্র",
-    "Route map of {bus}": "{bus} এর রুট মানচিত্র",
-
-    //Bus Stops:
-    "Bus stop": "বাস স্টপ",
-    "Bus stops": "বাস স্টপ",
-
-    //Counters:
-    "Counters": "কাউন্টার",
-
-    //Stoppages:
-    "Bus stoppage": "বাস স্টপেজ",
-
-    //Faq:
-    "FAQ": "প্রায়শই জিজ্ঞাসিত প্রশ্ন",
-    "Good to know": "জানা ভালো",
-    "What the data does and doesn’t cover.": "ডেটা কি কভার করে এবং কি কভার করে না।",
-    "Does each bus run in both directions?": "প্রতিটি বাস কি উভয় দিকে চলে?",
-    "The route data lists every bus with a two-way arrow and has no one-way information, so routes are treated as running both ways. Check locally if a service is one-way.": "রুট ডেটা প্রতিটি বাসকে দুই-দিকের তীর দিয়ে তালিকাভুক্ত করে এবং এক-দিকের তথ্য নেই, তাই রুটগুলোকে উভয় দিকেই চলাচলকারী হিসেবে বিবেচনা করা হয়। একটি সার্ভিস এক-দিকের কিনা তা স্থানীয়ভাবে পরীক্ষা করুন।",
-    "How reliable are the fares?": "ভাড়া কতটা নির্ভরযোগ্য?",
-    "The route spreadsheet has no fares. Any fare shown is approximate and unverified, so confirm with the conductor.": "রুট স্প্রেডশীটে কোনো ভাড়া নেই। প্রদর্শিত যেকোনো ভাড়া আনুমানিক এবং যাচাই করা হয়নি, তাই কনডাক্টরের সঙ্গে নিশ্চিত করুন।",
-    "What does “direct” mean?": "“সরাসরি” মানে কি?",
-    "A direct result is a single bus that lists both of your stops. Journeys that need a change of bus are shown separately, with the transfer stop.": "একটি সরাসরি ফলাফল হল একটি একক বাস যা উভয় স্টপকে তালিকাভুক্ত করে। যাত্রাগুলো যা বাস পরিবর্তনের প্রয়োজন তা আলাদাভাবে দেখানো হয়, ট্রান্সফার স্টপ সহ।",
-    "Are schedules and travel times included?": "সূচি এবং ভ্রমণের সময় অন্তর্ভুক্ত আছে কি?",
-    "No. The data has stop sequences only, so there are no timetables, operating hours or travel-time estimates.": "না। ডেটাতে শুধুমাত্র স্টপ ক্রম রয়েছে, তাই কোনো সময়সূচি, কার্যকরী সময় বা ভ্রমণের সময়ের অনুমান নেই।",
-    "Why can’t I find my stop?": "কেন আমি আমার স্টপ খুঁজে পাচ্ছি না?",
-    "Only stops that appear in the route data can be searched. Try a nearby or better-known stop, or check the spelling.": "শুধুমাত্র সেই স্টপগুলো খুঁজে পাওয়া যায় যা রুট ডেটাতে উপস্থিত। কাছাকাছি বা আরও পরিচিত স্টপ চেষ্টা করুন, অথবা বানান পরীক্ষা করুন।",
-
-    //CTA Band:
-    "Saved routes": "সংরক্ষিত রুট",
-    "Ride the same routes every day?": "প্রতিদিন একই রুটে যাতায়াত করেন?",
-    "Save your regular trips and open them again in one tap.": "আপনার নিয়মিত ট্রিপগুলো সংরক্ষণ করুন এবং এক ট্যাপেই আবার খুলুন।",
-    "No account needed": "অ্যাকাউন্টের প্রয়োজন নেই",
-    "Saved in this browser": "এই ব্রাউজারে সংরক্ষিত",
-    "Open a trip in one tap": "এক ট্যাপেই ট্রিপ খুলুন",
-    "Open saved routes": "সংরক্ষিত রুট খুলুন",
-    "Browse all buses": "সব বাস দেখুন",
+        "commuter.six.tag": "Boarding",
+        "commuter.six.title": "Board where it stops",
+        "commuter.six.text": "Wait at the marked stop and step back from the road. Buses rarely stop in between.",
 
 
-    // Dhaka Locations:
-    "Azimpur": "আজিমপুর",
-    "Airport": "এয়ারপোর্ট",
-    
-    "Banani": "বনানী",
+        //How It Works
+        "why_us_badge": "Why Dhaka Bus Finder",
+        "why_us_title": "Everything you need to",
+        "why_us_highlight": "ride with confidence",
+        "why_us_subtitle": "More than a route list: stops, fares, services and hubs in one place.",
+        "why_stops_title": "Every stop, in order",
+        "why_stops_desc": "See the full stop-by-stop path of any bus before you leave home.",
+        "why_fare_title": "Estimated fare",
+        "why_fare_desc": "BRTA-based approximate fares so you know the cost upfront.",
+        "why_lang_title": "Bangla & English",
+        "why_lang_desc": "Switch language anytime. Stop names work in both.",
+        "why_types_title": "Five service types",
+        "why_types_desc": "Compare buses by the kind of service that suits you.",
+        "why_hubs_title": "Major interchange hubs",
+        "why_hubs_desc": "Spot the busiest junctions and which buses meet there.",
+        "why_save_title": "Save your regular buses",
+        "why_save_desc": "Bookmark the routes you use daily for one-tap access.",
+        "why_save_chip": "Saved on your device",
+        "semi_sitting": "Semi-sitting",
+        "general": "General",
+        "ac_service": "AC",
+        "local_service": "Local",
+        "circular": "Circular",
 
-    "Dhanmondi": "ধানমন্ডি",
-    "Dhanmondi 1": "ধানমন্ডি ১",
-    "Dhanmondi 2": "ধানমন্ডি ২",
-    "Dhanmondi 3": "ধানমন্ডি ৩",
-    "Dhanmondi 4": "ধানমন্ডি ৪",
-    "Dhanmondi 5": "ধানমন্ডি ৫",
-    "Dhanmondi 6": "ধানমন্ডি ৬",
-    "Dhanmondi 7": "ধানমন্ডি ৭",
-    "Dhanmondi 8": "ধানমন্ডি ৮",
-    "Dhanmondi 9": "ধানমন্ডি ৯",
+    },
+    bn: {
+        //Header:
+        "Dhaka Bus Finder": "ঢাকা বাস ফাইন্ডার",
+        "Home": "হোম",
+        "Explore": "ঘুরে দেখুন",
+        "Directory": "বাসের তালিকা",
+        "Saved": "সংরক্ষিত",
+        "Find a Bus": "বাস খুঁজুন",
 
-    "Farmgate": "ফার্মগেট",
-    
-    "Gabtoli": "গাবতলী",
-    "Gulshan": "গুলশান",
-    "Gulshan 1": "গুলশান ১",
-    "Gulshan 2": "গুলশান ২",
-    "Gulshan 3": "গুলশান ৩",
-    "Gulshan 4": "গুলশান ৪",
-    "Gulshan 5": "গুলশান ৫",
-    "Gulshan 6": "গুলশান ৬",
-    "Gulshan 7": "গুলশান ৭",
-    "Gulshan 8": "গুলশান ৮",
-    "Gulshan 9": "গুলশান ৯",
-    "Gulistan": "গুলিস্তান",
+        //Hero:
+        "Dhaka City Transit • Dhaka Bus Directory": "ঢাকা সিটি ট্রানজিট • ঢাকা বাস ডিরেক্টরি",
+        "hero.titleBefore": " ",
+        "hero.titleHighlight": "ঢাকার পথ",
+        "hero.titleAfter": "এখন হাতের মুঠোয়",
+        "hero.description": "সঠিক বাস, কাছের কাউন্টার আর পথের প্রতিটি স্টপেজ খুঁজে নিন, লোকাল থেকে এসি, পুরো শহর জুড়ে।",
+        "All DMP Corridors": "সকল ডিএমপি করিডোর",
+        "Verified Stoppages": "যাচাইকৃত বাস স্টপেজ",
+        "Showing": "দেখানো হচ্ছে",
 
-    "Jatrabari": "যাত্রাবাড়ী",
-    
-    "Khilkhet": "খিলক্ষেত",
-    "Khilgaon": "খিলগাঁও",
-    "Kawran Bazar": "কাওরান বাজার",
-    "kalshi": "কালশী",
-    "Kakoli": "কাকলী",
-    "Kuril Bishwa Road": "কুড়িল বিশ্ব রোড",
+        //Homepage:
+        "network_intelligence": "নেটওয়ার্ক ইন্টেলিজেন্স",
+        "dhaka_at_a_glance": "ঢাকা এক দৃষ্টিতে",
+        "discover_numbers": "ঢাকার সংযুক্ত বাস নেটওয়ার্কের পিছনের সংখ্যা খুঁজুন।",
+        "dataset_overview": "ডেটাসেট ওভারভিউ",
 
-    "Mohakhali": "মহাখালী",
-    "Mohammadpur": "মোহাম্মদপুর",
-    
-    "Mirpur 10": "মিরপুর ১০",
-    "Mirpur 11": "মিরপুর ১১",
-    "Mirpur 12": "মিরপুর ১২",
-    "Mirpur 13": "মিরপুর ১৩",
-    "Mirpur 14": "মিরপুর ১৪",
-    "Mirpur 15": "মিরপুর ১৫",
-    "Mirpur 1": "মিরপুর ১",
-    "Mirpur 2": "মিরপুর ২",
-    "Mirpur 3": "মিরপুর ৩",
-    "Mirpur 4": "মিরপুর ৪",
-    "Mirpur 5": "মিরপুর ৫",
-    "Mirpur 6": "মিরপুর ৬",
-    "Mirpur 7": "মিরপুর ৭",
-    "Mirpur 8": "মিরপুর ৮",
-    "Mirpur 9": "মিরপুর ৯",
+        //Stats Strip:
+        "Bus routes": "বাস রুট",
+        "Routes across Dhaka": "ঢাকার মধ্যে রুট",
+        "Distinct stops": "ভিন্ন স্টপ",
+        "Connected locations": "সংযুক্ত স্থান",
+        "Service types": "সার্ভিসের ধরন",
+        "Different bus categories": "বিভিন্ন বাসের ধরন",
+        "Longest route": "সবচেয়ে দীর্ঘ রুট",
+        "Stops on a single route": "একটি রুটে স্টপ",
 
-    "Motijheel": "মতিঝিল",
-    
-    "Pallabi": "পল্লবী",
-    "Paltan": "পল্টন",
-    
-    "Rampura": "রামপুরা",
+        //Trip Planner:
+        "trip.title": "আপনার যাত্রা পরিকল্পনা করুন",
+        "trip.description": "সঠিক বাস খুঁজুন। আপনার রুট আবিষ্কার করুন।",
+        "trip.directRoutes": "সরাসরি রুট",
+        "trip.findBuses": "বাস খুঁজুন",
+        "trip.popularTrips": "পপুলার যাত্রা",
 
-    "Shyamoli": "শ্যামলী",
-    "Shahbag": "শাহবাগ",
-    "Sadarghat": "সদরঘাট",
-    "Savar": "সাভার",
-    "Shantinagar": "শান্তিনগর",
+        //Easy & Convient
+        "convenient_badge": "সহজ ও সুবিধাজনক",
+        "convenient_title": "আপনার যাত্রা,সহজীকৃত",
+        "convenient_des": "ঢাকায় সঠিক বাস খুঁজে বের করা জটিল হতে হবে না।",
 
-    "Tejgaon": "তেজগাঁও",
-    "Uttara": "উত্তরা",
-  },
+        step_label: "ধাপ",
+        step_search_title: "আপনার রুট খুঁজুন",
+        step_search_text: "আপনি কোথা থেকে কোথায় যেতে চান তা লিখুন। আমরা ঢাকার বাস নেটওয়ার্ক থেকে মিলিয়ে সঠিক বাস বের করব।",
+        step_search_cta: "রুট খুঁজুন",
+        step_search_chip1: "মিরপুর ১০",
+        step_search_chip2: "মতিঝিল",
+        step_search_chip3: "সরাসরি বাস",
+
+        step_compare_title: "বিকল্পগুলো তুলনা করুন",
+        step_compare_text: "বাস সার্ভিস, স্টপ ও রুট পাশাপাশি দেখুন। আপনার যাত্রার জন্য সবচেয়ে সুবিধাজনক বিকল্পটি বেছে নিন।",
+        step_compare_cta: "সব বাস দেখুন",
+        step_compare_chip1: "সেমি-সিটিং",
+        step_compare_chip2: "এসি",
+        step_compare_chip3: "সাধারণ",
+
+        step_hubs_title: "হাব স্টপ থেকে শুরু করুন",
+        step_hubs_text: "পল্টন, শাহবাগ, মিরপুর ১০, ফার্মগেটের মতো প্রধান ইন্টারচেঞ্জে কোন কোন বাস থামে তা এক নজরে দেখুন।",
+        step_hubs_cta: "হাব দেখুন",
+        step_hubs_chip1: "পল্টন",
+        step_hubs_chip2: "শাহবাগ",
+        step_hubs_chip3: "ফার্মগেট",
+        step_hubs_chip4: "এয়ারপোর্ট",
+
+        step_services_title: "সার্ভিস ধরন অনুযায়ী বেছে নিন",
+        step_services_text: "সেমি-সিটিং, সাধারণ, এসি, লোকাল বা সার্কুলার, পছন্দ অনুযায়ী ফিল্টার করে আপনার মতো বাস খুঁজে নিন।",
+        step_services_cta: "সার্ভিস দেখুন",
+        step_services_chip1: "এসি সার্ভিস",
+        step_services_chip2: "লোকাল",
+        step_services_chip3: "সার্কুলার",
+
+        step_fare_title: "আনুমানিক ভাড়া জানুন",
+        step_fare_text: "প্রতিটি বাসে বিআরটিএ নির্ধারিত আনুমানিক ভাড়া দেখুন, যাতে যাত্রার আগেই খরচের ধারণা পান।",
+        step_fare_cta: "ভাড়া দেখুন",
+        step_fare_chip1: "৳১০ – ৳৪৫",
+        step_fare_chip2: "বিআরটিএ রেট",
+        step_fare_chip3: "স্বচ্ছ ভাড়া",
+
+        step_save_title: "সংরক্ষণ করুন এবং ভ্রমণ করুন",
+        step_save_text: "পছন্দের বাস সংরক্ষণ করুন, যাতে পরের বার দ্রুত খুঁজে পান এবং নিশ্চিন্তে যাত্রা করতে পারেন।",
+        step_save_cta: "সংরক্ষিত বাস",
+        step_save_chip1: "সংরক্ষণ",
+        step_save_chip2: "দ্রুত অ্যাক্সেস",
+        step_save_chip3: "ফ্রি",
+
+        //How It Works:
+        "why_us_badge": "কেন ঢাকা বাস ফাইন্ডার",
+        "why_us_title": "আত্মবিশ্বাসে চলার জন্য",
+        "why_us_highlight": "যা যা দরকার",
+        "why_us_subtitle": "শুধু রুটের তালিকা নয়: স্টপ, ভাড়া, সার্ভিস ও হাব, সব এক জায়গায়।",
+        "why_stops_title": "প্রতিটি স্টপ, ক্রমানুসারে",
+        "why_stops_desc": "বাড়ি থেকে বের হওয়ার আগেই যেকোনো বাসের পূর্ণ স্টপ-তালিকা দেখে নিন।",
+        "why_fare_title": "আনুমানিক ভাড়া",
+        "why_fare_desc": "বিআরটিএ ভিত্তিক আনুমানিক ভাড়া, যাতে আগেই খরচ জানতে পারেন।",
+        "why_lang_title": "বাংলা ও ইংরেজি",
+        "why_lang_desc": "যেকোনো সময় ভাষা বদলান। স্টপের নাম দুই ভাষাতেই চলে।",
+        "why_types_title": "পাঁচ ধরনের সার্ভিস",
+        "why_types_desc": "পছন্দের সার্ভিস অনুযায়ী বাস তুলনা করুন।",
+        "why_hubs_title": "প্রধান ইন্টারচেঞ্জ হাব",
+        "why_hubs_desc": "ব্যস্ততম জংশন এবং সেখানে কোন কোন বাস মিলিত হয় তা দেখুন।",
+        "why_save_title": "নিয়মিত বাস সংরক্ষণ করুন",
+        "why_save_desc": "প্রতিদিনের রুট বুকমার্ক করে এক ট্যাপেই খুলুন।",
+        "why_save_chip": "আপনার ডিভাইসে সংরক্ষিত",
+        "semi_sitting": "সেমি-সিটিং",
+        "general": "সাধারণ",
+        "ac_service": "এসি",
+        "local_service": "লোকাল",
+        "circular": "সার্কুলার",
+        "less_confusion": "কম বিভ্রান্তি,",
+        "more_confident_journeys": "বেশি আত্মবিশ্বাসী যাত্রা।",
+        "made_for_dhaka_commuters": "ঢাকার যাত্রীদের জন্য তৈরি",
+
+
+        //Service Types:
+        "Semi-Sitting": "সেমি-সিটিং",
+        "Regular": "সাধারণ",
+        "AC services": "এসি সার্ভিস",
+        "Local service": "লোকাল সার্ভিস",
+        "Circular": "সার্কুলার",
+        "bus": "বাস",
+        "buses": "বাস",
+        "Browse by service type": "সার্ভিসের ধরন অনুযায়ী খুঁজুন",
+        "Bars compare each type with the largest one. A bus can list more than one type, so counts overlap.": "বারগুলো প্রতিটি ধরনকে সবচেয়ে বড় ধরনের সঙ্গে তুলনা করে। একটি বাস একাধিক ধরনের হতে পারে, তাই সংখ্যাগুলো একে অপরের সঙ্গে মিলে যেতে পারে।",
+
+        //Hub Stops:
+        "Dhaka transit network": "ঢাকার ট্রানজিট নেটওয়ার্ক",
+        "Where the city connects.": "যেখানে শহর এক হয়।",
+        "Explore Dhaka's busiest interchange points and discover the bus services connecting different parts of the city.": "ঢাকার সবচেয়ে ব্যস্ত ইন্টারচেঞ্জ পয়েন্টগুলো দেখুন এবং শহরের বিভিন্ন অংশকে যুক্ত করা বাস সার্ভিস খুঁজে নিন।",
+        "Explore all routes": "সব রুট দেখুন",
+        "Transit hub": "ট্রানজিট হাব",
+        "Major bus interchange": "প্রধান বাস ইন্টারচেঞ্জ",
+        "Serving this location": "এই স্থানে চলাচলকারী",
+        "Available services": "উপলব্ধ সার্ভিস",
+        "Explore buses": "বাস দেখুন",
+        "hubs.ariaLabel": "{name} এ চলাচলকারী {n}টি বাস দেখুন",
+        "hubs.more": "আরও {n}টি",
+
+        //Commuter Tips
+        "commuter.tips.badge": "যাত্রীদের পরামর্শ",
+        "commuter.tips.title": "স্মার্ট যাত্রায়, সহজ ঢাকা",
+        "commuter.tips.description": "নিত্যদিনের যাত্রীদের কাছ থেকে কিছু দরকারি টিপস। সবগুলো পড়তে ড্র্যাগ বা সোয়াইপ করুন।",
+
+        "commuter.one.tag": "সময় নির্বাচন",
+        "commuter.one.title": "যানজটের আগেই বের হন",
+        "commuter.one.text": "সকাল-সন্ধ্যায় ভিড় বেশি থাকে। তাই ২০–৩০ মিনিট আগে বের হলে সহজেই বসার আসন পেতে পারেন।",
+
+        "commuter.two.tag": "রুট",
+        "commuter.two.title": "পূর্বেই বাসের স্টপেজ দেখুন",
+        "commuter.two.text": "স্টপেজের নাম ভিন্ন হতে পারে। তাই বাসের রুট তালিকা দেখে গন্তব্যের স্টপেজ নিশ্চিত করুন।",
+
+        "commuter.three.tag": "ভাড়া",
+        "commuter.three.title": "খুচরা টাকা সঙ্গে রাখুন",
+        "commuter.three.text": "দূরত্ব অনুযায়ী বাসভাড়া নির্ধারিত হয়। তাই ভাংতি ঝামেলা এড়াতে ছোট নোট বা খুচরা টাকা রাখুন।",
+
+        "commuter.four.tag": "বাসে উঠুন",
+        "commuter.four.title": "গন্তব্যের নাম জানান",
+        "commuter.four.text": "বাসে ওঠার সময় আপনার গন্তব্য জানান, হেলপার আপনাকে সঠিক সময়ে নামতে সাহায্য করবেন।",
+
+        "commuter.five.tag": "শর্টকাট",
+        "commuter.five.title": "প্রয়োজনীয় রুট সংরক্ষণ",
+        "commuter.five.text": "নিয়মিত যাতায়াতের বাসে সেভ করুন, যাতে প্রতিদিনের রুট এক ট্যাপেই খুঁজে পান।",
+
+        "commuter.six.tag": "বাসে ওঠা",
+        "commuter.six.title": "নির্ধারিত স্টপেজে বাসে উঠুন",
+        "commuter.six.text": "নির্ধারিত স্টপেজে অপেক্ষা করুন এবং রাস্তা থেকে দূরে থাকুন। বাস সাধারণত মাঝপথে থামে না।",
+
+
+        //Bus Search Form:
+        "All buses": "সব বাস",
+        "buses.browseAll": "সব বাস দেখুন, বর্ণানুক্রমে।",
+        "Search Bus Name": "বাসের নাম খুঁজুন",
+        "Serves Area / Stop": "এলাকা / স্টপেজ",
+        "Service Type": "সার্ভিসের ধরন",
+        "All service types": "সব ধরনের সার্ভিস",
+        "search.busPlaceholder": "যেমন: আলিফ, বিকাশ, আছিম...",
+        "search.stopPlaceholder": "যেমন: ফার্মগেট, মিরপুর ১০...",
+        "Filter": "ফিল্টার",
+        "Clear": "মুছে ফেলুন",
+
+        //Bus Card:
+        "busCard.stops": "{n}টি স্টপ",
+        "busCard.via": "{stops} হয়ে",
+        "View Route": "রুট দেখুন",
+
+        //Pagination:
+        "Previous": "আগের",
+        "Next": "পরের",
+        "Page {currentPage} of {totalPages}": "{totalPages} পৃষ্ঠার মধ্যে {currentPage}",
+        "Bus directory pagination": "বাসের তালিকার পৃষ্ঠা নেভিগেশন",
+
+        //Bus Route:
+        "Counter": "কাউন্টার",
+        "Route": "রুট",
+        "Stops": "স্টপ",
+        "Stop": "স্টপ",
+        "Stoppage": "স্টপেজ",
+        "Stoppages": "স্টপেজ",
+        "Route map": "রুট মানচিত্র",
+        "Route map of {bus}": "{bus} এর রুট মানচিত্র",
+        "Timing": "সময়",
+        "Fare": "ভাড়া",
+        "Onboard": "বাসে উঠুন",
+        "Shortcut": "শর্টকাট",
+        "Boarding": "যাত্রা শুরু করা",
+
+
+        //Bus Stops:
+        "Bus stop": "বাস স্টপ",
+        "Bus stops": "বাস স্টপ",
+
+        //Counters:
+        "Counters": "কাউন্টার",
+
+        //Stoppages:
+        "Bus stoppage": "বাস স্টপেজ",
+
+        //Faq:
+        "FAQ": "প্রায়শই জিজ্ঞাসিত প্রশ্ন",
+        "Good to know": "জানা ভালো",
+        "What the data does and doesn’t cover.": "ডেটা কি কভার করে এবং কি কভার করে না।",
+        "Does each bus run in both directions?": "প্রতিটি বাস কি উভয় দিকে চলে?",
+        "The route data lists every bus with a two-way arrow and has no one-way information, so routes are treated as running both ways. Check locally if a service is one-way.": "রুট ডেটা প্রতিটি বাসকে দুই-দিকের তীর দিয়ে তালিকাভুক্ত করে এবং এক-দিকের তথ্য নেই, তাই রুটগুলোকে উভয় দিকেই চলাচলকারী হিসেবে বিবেচনা করা হয়। একটি সার্ভিস এক-দিকের কিনা তা স্থানীয়ভাবে পরীক্ষা করুন।",
+        "How reliable are the fares?": "ভাড়া কতটা নির্ভরযোগ্য?",
+        "The route spreadsheet has no fares. Any fare shown is approximate and unverified, so confirm with the conductor.": "রুট স্প্রেডশীটে কোনো ভাড়া নেই। প্রদর্শিত যেকোনো ভাড়া আনুমানিক এবং যাচাই করা হয়নি, তাই কনডাক্টরের সঙ্গে নিশ্চিত করুন।",
+        "What does “direct” mean?": "“সরাসরি” মানে কি?",
+        "A direct result is a single bus that lists both of your stops. Journeys that need a change of bus are shown separately, with the transfer stop.": "একটি সরাসরি ফলাফল হল একটি একক বাস যা উভয় স্টপকে তালিকাভুক্ত করে। যাত্রাগুলো যা বাস পরিবর্তনের প্রয়োজন তা আলাদাভাবে দেখানো হয়, ট্রান্সফার স্টপ সহ।",
+        "Are schedules and travel times included?": "সূচি এবং ভ্রমণের সময় অন্তর্ভুক্ত আছে কি?",
+        "No. The data has stop sequences only, so there are no timetables, operating hours or travel-time estimates.": "না। ডেটাতে শুধুমাত্র স্টপ ক্রম রয়েছে, তাই কোনো সময়সূচি, কার্যকরী সময় বা ভ্রমণের সময়ের অনুমান নেই।",
+        "Why can’t I find my stop?": "কেন আমি আমার স্টপ খুঁজে পাচ্ছি না?",
+        "Only stops that appear in the route data can be searched. Try a nearby or better-known stop, or check the spelling.": "শুধুমাত্র সেই স্টপগুলো খুঁজে পাওয়া যায় যা রুট ডেটাতে উপস্থিত। কাছাকাছি বা আরও পরিচিত স্টপ চেষ্টা করুন, অথবা বানান পরীক্ষা করুন।",
+
+        //CTA Band:
+        "Saved routes": "সংরক্ষিত রুট",
+        "Ride the same routes every day?": "প্রতিদিন একই রুটে যাতায়াত করেন?",
+        "Save your regular trips and open them again in one tap.": "আপনার নিয়মিত ট্রিপগুলো সংরক্ষণ করুন এবং এক ট্যাপেই আবার খুলুন।",
+        "No account needed": "অ্যাকাউন্টের প্রয়োজন নেই",
+        "Saved in this browser": "এই ব্রাউজারে সংরক্ষিত",
+        "Open a trip in one tap": "এক ট্যাপেই ট্রিপ খুলুন",
+        "Open saved routes": "সংরক্ষিত রুট খুলুন",
+        "Browse all buses": "সব বাস দেখুন",
+
+
+        // Dhaka Locations:
+        "Azimpur": "আজিমপুর",
+        "Airport": "এয়ারপোর্ট",
+
+        "Banani": "বনানী",
+
+        "Dhanmondi": "ধানমন্ডি",
+        "Dhanmondi 1": "ধানমন্ডি ১",
+        "Dhanmondi 2": "ধানমন্ডি ২",
+        "Dhanmondi 3": "ধানমন্ডি ৩",
+        "Dhanmondi 4": "ধানমন্ডি ৪",
+        "Dhanmondi 5": "ধানমন্ডি ৫",
+        "Dhanmondi 6": "ধানমন্ডি ৬",
+        "Dhanmondi 7": "ধানমন্ডি ৭",
+        "Dhanmondi 8": "ধানমন্ডি ৮",
+        "Dhanmondi 9": "ধানমন্ডি ৯",
+
+        "Farmgate": "ফার্মগেট",
+
+        "Gabtoli": "গাবতলী",
+        "Gulshan": "গুলশান",
+        "Gulshan 1": "গুলশান ১",
+        "Gulshan 2": "গুলশান ২",
+        "Gulshan 3": "গুলশান ৩",
+        "Gulshan 4": "গুলশান ৪",
+        "Gulshan 5": "গুলশান ৫",
+        "Gulshan 6": "গুলশান ৬",
+        "Gulshan 7": "গুলশান ৭",
+        "Gulshan 8": "গুলশান ৮",
+        "Gulshan 9": "গুলশান ৯",
+        "Gulistan": "গুলিস্তান",
+
+        "Jatrabari": "যাত্রাবাড়ী",
+
+        "Khilkhet": "খিলক্ষেত",
+        "Khilgaon": "খিলগাঁও",
+        "Kawran Bazar": "কাওরান বাজার",
+        "kalshi": "কালশী",
+        "Kakoli": "কাকলী",
+        "Kuril Bishwa Road": "কুড়িল বিশ্ব রোড",
+
+        "Mohakhali": "মহাখালী",
+        "Mohammadpur": "মোহাম্মদপুর",
+
+        "Mirpur 10": "মিরপুর ১০",
+        "Mirpur 11": "মিরপুর ১১",
+        "Mirpur 12": "মিরপুর ১২",
+        "Mirpur 13": "মিরপুর ১৩",
+        "Mirpur 14": "মিরপুর ১৪",
+        "Mirpur 15": "মিরপুর ১৫",
+        "Mirpur 1": "মিরপুর ১",
+        "Mirpur 2": "মিরপুর ২",
+        "Mirpur 3": "মিরপুর ৩",
+        "Mirpur 4": "মিরপুর ৪",
+        "Mirpur 5": "মিরপুর ৫",
+        "Mirpur 6": "মিরপুর ৬",
+        "Mirpur 7": "মিরপুর ৭",
+        "Mirpur 8": "মিরপুর ৮",
+        "Mirpur 9": "মিরপুর ৯",
+
+        "Motijheel": "মতিঝিল",
+
+        "Pallabi": "পল্লবী",
+        "Paltan": "পল্টন",
+
+        "Rampura": "রামপুরা",
+
+        "Shyamoli": "শ্যামলী",
+        "Shahbag": "শাহবাগ",
+        "Sadarghat": "সদরঘাট",
+        "Savar": "সাভার",
+        "Shantinagar": "শান্তিনগর",
+
+        "Tejgaon": "তেজগাঁও",
+        "Uttara": "উত্তরা",
+    },
 };
 
 // --------------------------------------------------
@@ -427,45 +491,45 @@ const translations = {
 // --------------------------------------------------
 
 const isSupportedLanguage = (language) =>
-  SUPPORTED_LANGUAGES.includes(language);
+    SUPPORTED_LANGUAGES.includes(language);
 
 const getStoredLanguage = () => {
-  if (typeof window === "undefined") return DEFAULT_LANGUAGE;
+    if (typeof window === "undefined") return DEFAULT_LANGUAGE;
 
-  try {
-    const savedLanguage = window.localStorage.getItem(STORAGE_KEY);
+    try {
+        const savedLanguage = window.localStorage.getItem(STORAGE_KEY);
 
-    return isSupportedLanguage(savedLanguage)
-      ? savedLanguage
-      : DEFAULT_LANGUAGE;
-  } catch {
-    return DEFAULT_LANGUAGE;
-  }
+        return isSupportedLanguage(savedLanguage)
+            ? savedLanguage
+            : DEFAULT_LANGUAGE;
+    } catch {
+        return DEFAULT_LANGUAGE;
+    }
 };
 
 const interpolate = (text, params) => {
-  if (!params) return text;
+    if (!params) return text;
 
-  return text.replace(/\{(\w+)\}/g, (match, key) => {
-    return params[key] ?? match;
-  });
+    return text.replace(/\{(\w+)\}/g, (match, key) => {
+        return params[key] ?? match;
+    });
 };
 
 const translateText = (value, dictionary) => {
-  if (!value || !value.trim()) return value;
+    if (!value || !value.trim()) return value;
 
-  const trimmedValue = value.trim();
-  const translatedValue = dictionary[trimmedValue];
+    const trimmedValue = value.trim();
+    const translatedValue = dictionary[trimmedValue];
 
-  if (!translatedValue) return value;
+    if (!translatedValue) return value;
 
-  const start = value.indexOf(trimmedValue);
+    const start = value.indexOf(trimmedValue);
 
-  return (
-    value.slice(0, start) +
-    translatedValue +
-    value.slice(start + trimmedValue.length)
-  );
+    return (
+        value.slice(0, start) +
+        translatedValue +
+        value.slice(start + trimmedValue.length)
+    );
 };
 
 // --------------------------------------------------
@@ -473,117 +537,117 @@ const translateText = (value, dictionary) => {
 // --------------------------------------------------
 
 const SKIPPED_TAGS = new Set([
-  "SCRIPT",
-  "STYLE",
-  "NOSCRIPT",
-  "TEXTAREA",
+    "SCRIPT",
+    "STYLE",
+    "NOSCRIPT",
+    "TEXTAREA",
 ]);
 
 const TRANSLATABLE_ATTRIBUTES = [
-  "placeholder",
-  "title",
-  "aria-label",
-  "alt",
+    "placeholder",
+    "title",
+    "aria-label",
+    "alt",
 ];
 
 const translateDOM = (
-  root,
-  dictionary,
-  textRecords,
-  attributeRecords
+    root,
+    dictionary,
+    textRecords,
+    attributeRecords
 ) => {
-  if (!root) return;
+    if (!root) return;
 
-  const translateTextNode = (node) => {
-    const currentValue = node.nodeValue || "";
+    const translateTextNode = (node) => {
+        const currentValue = node.nodeValue || "";
 
-    let record = textRecords.get(node);
+        let record = textRecords.get(node);
 
-    if (!record) {
-      record = {
-        original: currentValue,
-        rendered: currentValue,
-      };
+        if (!record) {
+            record = {
+                original: currentValue,
+                rendered: currentValue,
+            };
 
-      textRecords.set(node, record);
-    } else if (currentValue !== record.rendered) {
-      // React or another script updated the original text.
-      record.original = currentValue;
-    }
+            textRecords.set(node, record);
+        } else if (currentValue !== record.rendered) {
+            // React or another script updated the original text.
+            record.original = currentValue;
+        }
 
-    const nextValue = translateText(
-      record.original,
-      dictionary
-    );
+        const nextValue = translateText(
+            record.original,
+            dictionary
+        );
 
-    if (nextValue !== currentValue) {
-      record.rendered = nextValue;
-      node.nodeValue = nextValue;
-    } else {
-      record.rendered = currentValue;
-    }
-  };
+        if (nextValue !== currentValue) {
+            record.rendered = nextValue;
+            node.nodeValue = nextValue;
+        } else {
+            record.rendered = currentValue;
+        }
+    };
 
-  const translateAttributes = (element) => {
-    let records = attributeRecords.get(element);
+    const translateAttributes = (element) => {
+        let records = attributeRecords.get(element);
 
-    if (!records) {
-      records = new Map();
-      attributeRecords.set(element, records);
-    }
+        if (!records) {
+            records = new Map();
+            attributeRecords.set(element, records);
+        }
 
-    TRANSLATABLE_ATTRIBUTES.forEach((attribute) => {
-      if (!element.hasAttribute(attribute)) return;
+        TRANSLATABLE_ATTRIBUTES.forEach((attribute) => {
+            if (!element.hasAttribute(attribute)) return;
 
-      const currentValue = element.getAttribute(attribute) || "";
+            const currentValue = element.getAttribute(attribute) || "";
 
-      let record = records.get(attribute);
+            let record = records.get(attribute);
 
-      if (!record) {
-        record = {
-          original: currentValue,
-          rendered: currentValue,
-        };
+            if (!record) {
+                record = {
+                    original: currentValue,
+                    rendered: currentValue,
+                };
 
-        records.set(attribute, record);
-      } else if (currentValue !== record.rendered) {
-        record.original = currentValue;
-      }
+                records.set(attribute, record);
+            } else if (currentValue !== record.rendered) {
+                record.original = currentValue;
+            }
 
-      const nextValue = translateText(
-        record.original,
-        dictionary
-      );
+            const nextValue = translateText(
+                record.original,
+                dictionary
+            );
 
-      if (nextValue !== currentValue) {
-        record.rendered = nextValue;
-        element.setAttribute(attribute, nextValue);
-      } else {
-        record.rendered = currentValue;
-      }
-    });
-  };
+            if (nextValue !== currentValue) {
+                record.rendered = nextValue;
+                element.setAttribute(attribute, nextValue);
+            } else {
+                record.rendered = currentValue;
+            }
+        });
+    };
 
-  const translateNode = (node) => {
-    if (!node) return;
+    const translateNode = (node) => {
+        if (!node) return;
 
-    if (node.nodeType === Node.TEXT_NODE) {
-      translateTextNode(node);
-      return;
-    }
+        if (node.nodeType === Node.TEXT_NODE) {
+            translateTextNode(node);
+            return;
+        }
 
-    if (node.nodeType !== Node.ELEMENT_NODE) return;
+        if (node.nodeType !== Node.ELEMENT_NODE) return;
 
-    const element = node;
+        const element = node;
 
-    if (SKIPPED_TAGS.has(element.tagName)) return;
+        if (SKIPPED_TAGS.has(element.tagName)) return;
 
-    translateAttributes(element);
+        translateAttributes(element);
 
-    Array.from(element.childNodes).forEach(translateNode);
-  };
+        Array.from(element.childNodes).forEach(translateNode);
+    };
 
-  translateNode(root);
+    translateNode(root);
 };
 
 // --------------------------------------------------
@@ -592,130 +656,130 @@ const translateDOM = (
 
 const LanguageContext = createContext(null);
 
-export function LanguageProvider({ children }) {
+export function LanguageProvider({children}) {
 
-  const [language, setLanguage] = useState(DEFAULT_LANGUAGE);
-  const [ready, setReady] = useState(false);
+    const [language, setLanguage] = useState(DEFAULT_LANGUAGE);
+    const [ready, setReady] = useState(false);
 
-  // Keep original DOM content between language changes.
-  const textRecordsRef = useRef(new WeakMap());
-  const attributeRecordsRef = useRef(new WeakMap());
+    // Keep original DOM content between language changes.
+    const textRecordsRef = useRef(new WeakMap());
+    const attributeRecordsRef = useRef(new WeakMap());
 
-  // Initialize saved language.
-  useEffect(() => {
-    setLanguage(getStoredLanguage());
-    setReady(true);
-  }, []);
+    // Initialize saved language.
+    useEffect(() => {
+        setLanguage(getStoredLanguage());
+        setReady(true);
+    }, []);
 
-  // Persist language and update document metadata.
-  useEffect(() => {
-    if (!ready || typeof window === "undefined") return;
+    // Persist language and update document metadata.
+    useEffect(() => {
+        if (!ready || typeof window === "undefined") return;
 
-    try {
-      window.localStorage.setItem(STORAGE_KEY, language);
-    } catch {
-      // Storage may be unavailable.
-    }
+        try {
+            window.localStorage.setItem(STORAGE_KEY, language);
+        } catch {
+            // Storage may be unavailable.
+        }
 
-    document.documentElement.lang = language;
-  }, [language, ready]);
+        document.documentElement.lang = language;
+    }, [language, ready]);
 
-  // Automatically translate the entire application.
-  useEffect(() => {
+    // Automatically translate the entire application.
+    useEffect(() => {
 
-    if (!ready || typeof document === "undefined") return;
+        if (!ready || typeof document === "undefined") return;
 
-    const root = document.getElementById("__next") || document.body;
-    const dictionary = translations[language] || {};
-    const textRecords = textRecordsRef.current;
-    const attributeRecords = attributeRecordsRef.current;
+        const root = document.getElementById("__next") || document.body;
+        const dictionary = translations[language] || {};
+        const textRecords = textRecordsRef.current;
+        const attributeRecords = attributeRecordsRef.current;
 
-    // Translate existing content.
-    translateDOM(
-      root,
-      dictionary,
-      textRecords,
-      attributeRecords
-    );
-
-    // Observe dynamically rendered React content.
-    const observer = new MutationObserver((records) => {
-      records.forEach((record) => {
-        if (record.type === "characterData") {
-          translateDOM(
-            record.target,
+        // Translate existing content.
+        translateDOM(
+            root,
             dictionary,
             textRecords,
             attributeRecords
-          );
+        );
 
-          return;
-        }
+        // Observe dynamically rendered React content.
+        const observer = new MutationObserver((records) => {
+            records.forEach((record) => {
+                if (record.type === "characterData") {
+                    translateDOM(
+                        record.target,
+                        dictionary,
+                        textRecords,
+                        attributeRecords
+                    );
 
-        if (record.type === "attributes") {
-          translateDOM(
-            record.target,
-            dictionary,
-            textRecords,
-            attributeRecords
-          );
+                    return;
+                }
 
-          return;
-        }
+                if (record.type === "attributes") {
+                    translateDOM(
+                        record.target,
+                        dictionary,
+                        textRecords,
+                        attributeRecords
+                    );
 
-        if (record.type === "childList") {
-          record.addedNodes.forEach((node) => {
-            translateDOM(
-              node,
-              dictionary,
-              textRecords,
-              attributeRecords
-            );
-          });
-        }
-      });
-    });
+                    return;
+                }
 
-    observer.observe(root, {
-      childList: true,
-      subtree: true,
-      characterData: true,
-      attributes: true,
-      attributeFilter: TRANSLATABLE_ATTRIBUTES,
-    });
+                if (record.type === "childList") {
+                    record.addedNodes.forEach((node) => {
+                        translateDOM(
+                            node,
+                            dictionary,
+                            textRecords,
+                            attributeRecords
+                        );
+                    });
+                }
+            });
+        });
 
-    return () => observer.disconnect();
-  }, [language, ready]);
+        observer.observe(root, {
+            childList: true,
+            subtree: true,
+            characterData: true,
+            attributes: true,
+            attributeFilter: TRANSLATABLE_ATTRIBUTES,
+        });
 
-  // Translation function.
-  const t = (key, params) => {
+        return () => observer.disconnect();
+    }, [language, ready]);
 
-    const translatedValue = translations[language]?.[key] ?? key;
-    return interpolate(translatedValue, params);
-  
-  };
+    // Translation function.
+    const t = (key, params) => {
 
-  // Toggle between English and Bangla.
-  const toggleLanguage = () => {
-    setLanguage((currentLanguage) =>
-      currentLanguage === "en" ? "bn" : "en"
+        const translatedValue = translations[language]?.[key] ?? key;
+        return interpolate(translatedValue, params);
+
+    };
+
+    // Toggle between English and Bangla.
+    const toggleLanguage = () => {
+        setLanguage((currentLanguage) =>
+            currentLanguage === "en" ? "bn" : "en"
+        );
+    };
+
+    const value = useMemo(() => ({
+            language,
+            setLanguage,
+            toggleLanguage,
+            t,
+            ready,
+        }),
+        [language, ready]);
+
+    return (
+        <LanguageContext.Provider value={value}>
+            {children}
+        </LanguageContext.Provider>
     );
-  };
-
-  const value = useMemo(() => ({
-      language,
-      setLanguage,
-      toggleLanguage,
-      t,
-      ready,
-    }),
-    [language, ready]);
-
-  return (
-    <LanguageContext.Provider value={value}>
-      {children}
-    </LanguageContext.Provider>
-  );
 }
 
 // --------------------------------------------------
@@ -723,13 +787,13 @@ export function LanguageProvider({ children }) {
 // --------------------------------------------------
 
 export function useLanguage() {
-  const context = useContext(LanguageContext);
+    const context = useContext(LanguageContext);
 
-  if (!context) {
-    throw new Error(
-      "useLanguage must be used inside LanguageProvider"
-    );
-  }
+    if (!context) {
+        throw new Error(
+            "useLanguage must be used inside LanguageProvider"
+        );
+    }
 
-  return context;
+    return context;
 }

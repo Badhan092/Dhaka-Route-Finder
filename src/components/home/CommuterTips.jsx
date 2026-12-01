@@ -6,6 +6,8 @@ import {ArrowLeft, ArrowRight} from "lucide-react";
 import {DEFAULT_TIPS} from "@/data/commuter";
 
 import {useSliderState} from "@/utils/useSliderState";
+import {useLanguage} from "@/context/LanguageContext";
+import {convertToBanglaNumber} from "@/utils/convertToBanglaNumber";
 
 import ProgressBar from "@/components/ui/ProgressBar";
 import Counter from "@/components/ui/Counter";
@@ -24,6 +26,7 @@ import "swiper/css";
 const SLIDES_PER_VIEW = {
     base: 3.5,
     breakpoints: {
+        300: {slidesPerView: 2.5},
         640: {slidesPerView: 2.5},
         1024: {slidesPerView: 3.5},
     },
@@ -31,6 +34,11 @@ const SLIDES_PER_VIEW = {
 
 
 const CommuterTips = ({tips = DEFAULT_TIPS,}) => {
+
+    const {t, language} = useLanguage();
+
+    const isBn = language === "bn";
+    const fmt = (n) => (isBn ? convertToBanglaNumber(n) : n);
 
     const total = tips.length;
     const slider = useSliderState(total);
@@ -42,15 +50,17 @@ const CommuterTips = ({tips = DEFAULT_TIPS,}) => {
 
             <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
                 <CommuterHeading
-                    title={"Ride smarter in Dhaka"}
-                    description={'Short tips from everyday commuters. Drag or swipe to read them all.'}
+                    t={t}
+                    title={t("commuter.tips.title")}
+                    description={t('commuter.tips.description')}
                 />
 
                 <div className="flex items-center gap-4">
-                    <Counter current={slider.current} total={total}/>
+                    <Counter fmt={fmt} current={slider.current} total={total}/>
                     <ProgressBar fill={slider.fill} className="w-16 sm:w-28"/>
                     <div className="flex gap-2.5">
                         <NavButton
+                            t={t}
                             variant="outline"
                             label="Previous tip"
                             icon={ArrowLeft}
@@ -80,7 +90,7 @@ const CommuterTips = ({tips = DEFAULT_TIPS,}) => {
             >
                 {tips.map((tip, i) => (
                     <SwiperSlide key={tip.title} className="!h-auto">
-                        <TipCard tip={tip} index={i}/>
+                        <TipCard t={t} tip={tip} fmt={fmt} index={i}/>
                     </SwiperSlide>
                 ))}
             </Swiper>

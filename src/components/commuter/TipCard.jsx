@@ -3,9 +3,10 @@ import {cx} from "@/utils/cx";
 import {pad} from "@/utils/pad";
 import {COMMUTER_TONES} from "@/data/styles";
 
-const TipCard = ({tip, index}) => {
+const TipCard = ({t, fmt, tip, index}) => {
+
     const {icon: Icon, tone = "teal", tag, title, text} = tip;
-    const c = COMMUTER_TONES[tone] ?? COMMUTER_TONES.teal;
+    const commuter = COMMUTER_TONES[tone] ?? COMMUTER_TONES.teal;
 
     return (
         <article
@@ -17,7 +18,7 @@ const TipCard = ({tip, index}) => {
                 "overflow-hidden " +
                 "rounded-[32px] " +
                 "p-6",
-                c.card)}
+                commuter.card)}
         >
             {/* Oversized background icon */}
             <Icon
@@ -30,27 +31,29 @@ const TipCard = ({tip, index}) => {
                     "group-hover:rotate-12 " +
                     "group-hover:scale-110 " +
                     "motion-reduce:transform-none",
-                    c.mark
+                    commuter.mark
                 )}
             />
 
             <div className="relative flex items-center justify-between">
                 {tag ? (
-                    <span className={cx("rounded-full px-3 py-1 text-xs font-bold", c.tag)}>{tag}</span>
+                    <span className={cx("rounded-full px-3 py-1 text-xs font-bold", commuter.tag)}>
+                        {t(tag)}
+                    </span>
                 ) : (
                     <span/>
                 )}
                 <span className="text-sm font-bold tabular-nums opacity-70" aria-hidden="true">
-                    {pad(index + 1)}
+                    {fmt(pad(index + 1))}
                 </span>
             </div>
 
             <div className="relative">
-                <span className={cx("mb-4 flex h-12 w-12 items-center justify-center rounded-2xl", c.icon)}>
+                <span className={cx("mb-4 flex h-12 w-12 items-center justify-center rounded-2xl", commuter.icon)}>
                     <Icon className="h-5 w-5" aria-hidden="true"/>
                 </span>
-                <h3 className="text-2xl font-black leading-tight tracking-tight">{title}</h3>
-                <p className={cx("mt-2 text-sm leading-relaxed", c.text)}>{text}</p>
+                <h3 className="text-2xl font-black leading-tight tracking-tight">{t(title)}</h3>
+                <p className={cx("mt-2 text-sm leading-relaxed", commuter.text)}>{t(text)}</p>
             </div>
         </article>
     );
