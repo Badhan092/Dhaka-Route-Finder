@@ -19,15 +19,7 @@ const HowItWorks = () => {
     return (
         <section
             aria-labelledby="why"
-            className="
-            relative
-            isolate
-            overflow-hidden
-            rounded-2xl
-            border
-            border-slate-200
-            bg-slate-50
-            px-5 py-9 sm:px-8 sm:py-12 lg:px-12 lg:py-14"
+            className="relative isolate overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-8 lg:p-12"
         >
             <div
                 aria-hidden="true"

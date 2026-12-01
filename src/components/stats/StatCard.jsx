@@ -1,5 +1,5 @@
 import React from "react";
-import {STAT_THEMES} from "@/data/stats";
+import {STAT_THEMES} from "@/data/styles";
 import {ArrowUpRight} from "lucide-react";
 
 const StatCard = ({item, index, value, t, fmt}) => {

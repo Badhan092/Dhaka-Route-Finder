@@ -1,6 +1,8 @@
 "use client";
 
-import {STEP_TONES, STEPS} from "@/data/steps";
+import {STEPS} from "@/data/steps";
+import {STEP_TONES} from "@/data/styles";
+
 import {useLanguage} from "@/context/LanguageContext";
 import {convertToBanglaNumber} from "@/utils/convertToBanglaNumber";
 import {useStackedScale} from "@/hooks/useStackedScale";

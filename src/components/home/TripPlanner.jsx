@@ -1,7 +1,7 @@
 import {useState} from "react";
 
 import {useLanguage} from "@/context/LanguageContext";
-import {ArrowRight, CircleDot, Flag, Navigation, Search,} from "lucide-react";
+import {ArrowRight, CircleDot, Flag, Search,} from "lucide-react";
 
 import BackgroundImage from "@/components/ui/BackgroundImage";
 import GlowBlobs from "@/components/ui/GlowBlobs";
@@ -137,9 +137,9 @@ const TripPlanner = ({stops = [], commutes = []}) => {
 
                 {commutes.length > 0 && (
                     <PopularTrips
-                        commutes={commutes}
-                        title={t("trip.popularTrips")}
                         t={t}
+                        title={t("trip.popularTrips")}
+                        commutes={commutes}
                     />
                 )}
             </div>
