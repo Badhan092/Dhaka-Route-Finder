@@ -442,6 +442,7 @@ const translations = {
 
         "Jatrabari": "যাত্রাবাড়ী",
 
+        "Kazipara": "কাজীপাড়া",
         "Khilkhet": "খিলক্ষেত",
         "Khilgaon": "খিলগাঁও",
         "Kawran Bazar": "কাওরান বাজার",
@@ -483,6 +484,10 @@ const translations = {
 
         "Tejgaon": "তেজগাঁও",
         "Uttara": "উত্তরা",
+
+
+        //Bus Names
+
     },
 };
 
