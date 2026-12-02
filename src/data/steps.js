@@ -8,3 +8,6 @@ export const STEPS = [
     { id: "fare",     icon: Banknote,   tone: "teal",    href: "#all-buses",     chips: ["step_fare_chip1", "step_fare_chip2", "step_fare_chip3"] },
     { id: "save",     icon: Bookmark,   tone: "violet",  href: "/saved",         chips: ["step_save_chip1", "step_save_chip2", "step_save_chip3"] },
 ];
+
+
+export const POINTS = ["No account needed", "Saved in this browser", "Open a trip in one tap",]

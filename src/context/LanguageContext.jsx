@@ -7,14 +7,14 @@ const SUPPORTED_LANGUAGES = ["en", "bn"];
 const translations = {
 
     en: {
-
-        // Header translations:
+        //Header:
         "Dhaka Bus Finder": "Dhaka Bus Finder",
         "Home": "Home",
         "Explore": "Explore",
         "Directory": "Directory",
         "Saved": "Saved",
         "Find a Bus": "Find a Bus",
+        "hero.badge": "Dhaka City Transit • Dhaka Bus Directory",
         "hero.titleBefore": "Navigate",
         "hero.titleHighlight": "Dhaka",
         "hero.titleAfter": "with Ease",
@@ -26,7 +26,7 @@ const translations = {
         "discover_numbers": "Discover the numbers behind Dhaka's connected bus network.",
         "dataset_overview": "Dataset overview",
 
-        // Trip Planner:
+        //Trip Planner:
         "trip.title": "Plan your trip",
         "trip.description": "Find the right bus. Discover your route.",
         "trip.directRoutes": "Direct routes",
@@ -56,54 +56,60 @@ const translations = {
 
 
         //Step
-        "convenient_badge": "Easy & Convenient",
-        "convenient_title": "Your Journey, Simplified",
-        "convenient_des": "Finding the right bus in Dhaka doesn't have to be complicated",
+        "step_badge": "Easy & Convenient",
+        "step_title": "Your Journey, Simplified",
+        "step_des": "Finding the right bus in Dhaka doesn't have to be complicated",
+        "step_label": "Step",
 
-        step_label: "Step",
+        //Step One
+        "step_search_title": "Search your route",
+        "step_search_text": "Enter where you're starting and where you want to go. We'll match the right buses from Dhaka's bus network.",
+        "step_search_cta": "Find route",
+        "step_search_chip1": "Mirpur 10",
+        "step_search_chip2": "Motijheel",
+        "step_search_chip3": "Direct bus",
 
-        step_search_title: "Search your route",
-        step_search_text: "Enter where you're starting and where you want to go. We'll match the right buses from Dhaka's bus network.",
-        step_search_cta: "Find route",
-        step_search_chip1: "Mirpur 10",
-        step_search_chip2: "Motijheel",
-        step_search_chip3: "Direct bus",
+        //Step Two
+        "step_compare_title": "Compare your options",
+        "step_compare_text": "See bus services, stops and routes side by side, then pick the most convenient option for your trip.",
+        "step_compare_cta": "View all buses",
+        "step_compare_chip1": "Semi-sitting",
+        "step_compare_chip2": "AC",
+        "step_compare_chip3": "General",
 
-        step_compare_title: "Compare your options",
-        step_compare_text: "See bus services, stops and routes side by side, then pick the most convenient option for your trip.",
-        step_compare_cta: "View all buses",
-        step_compare_chip1: "Semi-sitting",
-        step_compare_chip2: "AC",
-        step_compare_chip3: "General",
+        //Step Three
+        "step_hubs_title": "Start from a hub stop",
+        "step_hubs_text": "See at a glance which buses stop at major interchanges like Paltan, Shahbag, Mirpur 10 and Farmgate.",
+        "step_hubs_cta": "View hubs",
+        "step_hubs_chip1": "Paltan",
+        "step_hubs_chip2": "Shahbag",
+        "step_hubs_chip3": "Farmgate",
+        "step_hubs_chip4": "Airport",
 
-        step_hubs_title: "Start from a hub stop",
-        step_hubs_text: "See at a glance which buses stop at major interchanges like Paltan, Shahbag, Mirpur 10 and Farmgate.",
-        step_hubs_cta: "View hubs",
-        step_hubs_chip1: "Paltan",
-        step_hubs_chip2: "Shahbag",
-        step_hubs_chip3: "Farmgate",
-        step_hubs_chip4: "Airport",
+        //Step Four
+        "step_services_title": "Choose by service type",
+        "step_services_text": "Filter by semi-sitting, general, AC, local or circular, and find the bus that suits you.",
+        "step_services_cta": "View services",
+        "step_services_chip1": "AC service",
+        "step_services_chip2": "Local",
+        "step_services_chip3": "Circular",
 
-        step_services_title: "Choose by service type",
-        step_services_text: "Filter by semi-sitting, general, AC, local or circular, and find the bus that suits you.",
-        step_services_cta: "View services",
-        step_services_chip1: "AC service",
-        step_services_chip2: "Local",
-        step_services_chip3: "Circular",
+        //Step Five
+        "step_fare_title": "Know the estimated fare",
+        "step_fare_text": "Check the BRTA-based approximate fare on every bus, so you know the cost before you travel.",
+        "step_fare_cta": "View fares",
+        "step_fare_chip1": "৳10 – ৳45",
+        "step_fare_chip2": "BRTA rate",
+        "step_fare_chip3": "Transparent fare",
 
-        step_fare_title: "Know the estimated fare",
-        step_fare_text: "Check the BRTA-based approximate fare on every bus, so you know the cost before you travel.",
-        step_fare_cta: "View fares",
-        step_fare_chip1: "৳10 – ৳45",
-        step_fare_chip2: "BRTA rate",
-        step_fare_chip3: "Transparent fare",
+        //Step Six
+        "step_save_title": "Save & travel",
+        "step_save_text": "Save your favourite buses so you can find them quickly next time and travel with confidence.",
+        "step_save_cta": "Saved buses",
+        "step_save_chip1": "Save",
+        "step_save_chip2": "Quick access",
+        "step_save_chip3": "Free",
 
-        step_save_title: "Save & travel",
-        step_save_text: "Save your favourite buses so you can find them quickly next time and travel with confidence.",
-        step_save_cta: "Saved buses",
-        step_save_chip1: "Save",
-        step_save_chip2: "Quick access",
-        step_save_chip3: "Free",
 
         //Commuter Tips
         "commuter.tips.badge": "Commuter tips",
@@ -159,6 +165,33 @@ const translations = {
         "local_service": "Local",
         "circular": "Circular",
 
+
+        //FAQ:
+        "faq.badge": "FAQ",
+        "faq.title": "Good to know",
+        "faq.subtitle": "What the data does and doesn’t cover.",
+        "faq.disclaimer": "Route data comes from a community-compiled spreadsheet and may be out of date. Check locally before you travel.",
+
+        "faq.one.q": "How do I find a bus between two stops?",
+        "faq.one.a": "Choose your starting stop and your destination, then search. Direct buses and journeys that need a change are shown separately.",
+
+        "faq.two.q": "What if there is no direct bus?",
+        "faq.two.a": "Journeys that need a change of bus are shown separately, with the transfer stop where you switch. Check locally that both buses actually serve that stop.",
+
+        "faq.three.q": "What if there is no direct bus?",
+        "faq.three.a": "Journeys that need a change of bus are shown separately, with the transfer stop where you switch. Check locally that both buses actually serve that stop.",
+
+        "faq.four.q": "Does each bus run in both directions?",
+        "faq.four.a": "The route data lists every bus with a two-way arrow and has no one-way information, so routes are treated as running both ways. Check locally if a service is one-way.",
+
+        "faq.five.q": "How reliable are the fares?",
+        "faq.five.a": "The route spreadsheet has no fares. Any fare shown is approximate and unverified, so confirm with the conductor.",
+
+        "faq.six.q": "Are schedules and travel times included?",
+        "faq.six.a": "No. The data has stop sequences only, so there are no timetables, operating hours or travel-time estimates.",
+
+        "faq.seven.q": "Why can’t I find my stop?",
+        "faq.seven.a": "Only stops that appear in the route data can be searched. Try a nearby or better-known stop, or check the spelling.",
     },
     bn: {
         //Header:
@@ -170,7 +203,7 @@ const translations = {
         "Find a Bus": "বাস খুঁজুন",
 
         //Hero:
-        "Dhaka City Transit • Dhaka Bus Directory": "ঢাকা সিটি ট্রানজিট • ঢাকা বাস ডিরেক্টরি",
+        "hero.badge": "ঢাকা সিটি ট্রানজিট • ঢাকা বাস ডিরেক্টরি",
         "hero.titleBefore": " ",
         "hero.titleHighlight": "ঢাকার পথ",
         "hero.titleAfter": "এখন হাতের মুঠোয়",
@@ -202,54 +235,60 @@ const translations = {
         "trip.findBuses": "বাস খুঁজুন",
         "trip.popularTrips": "পপুলার যাত্রা",
 
-        //Easy & Convient
-        "convenient_badge": "সহজ ও সুবিধাজনক",
-        "convenient_title": "আপনার যাত্রা,সহজীকৃত",
-        "convenient_des": "ঢাকায় সঠিক বাস খুঁজে বের করা জটিল হতে হবে না।",
+        //Steps:
+        "step_badge": "সহজ ও সুবিধাজনক",
+        "step_title": "আপনার যাত্রা,সহজীকৃত",
+        "step_des": "ঢাকায় সঠিক বাস খুঁজে বের করা জটিল হতে হবে না।",
 
-        step_label: "ধাপ",
-        step_search_title: "আপনার রুট খুঁজুন",
-        step_search_text: "আপনি কোথা থেকে কোথায় যেতে চান তা লিখুন। আমরা ঢাকার বাস নেটওয়ার্ক থেকে মিলিয়ে সঠিক বাস বের করব।",
-        step_search_cta: "রুট খুঁজুন",
-        step_search_chip1: "মিরপুর ১০",
-        step_search_chip2: "মতিঝিল",
-        step_search_chip3: "সরাসরি বাস",
+        //Step One
+        "step_label": "ধাপ",
+        "step_search_title": "আপনার রুট খুঁজুন",
+        "step_search_text": "আপনি কোথা থেকে কোথায় যেতে চান তা লিখুন। আমরা ঢাকার বাস নেটওয়ার্ক থেকে মিলিয়ে সঠিক বাস বের করব।",
+        "step_search_cta": "রুট খুঁজুন",
+        "step_search_chip1": "মিরপুর ১০",
+        "step_search_chip2": "মতিঝিল",
+        "step_search_chip3": "সরাসরি বাস",
 
-        step_compare_title: "বিকল্পগুলো তুলনা করুন",
-        step_compare_text: "বাস সার্ভিস, স্টপ ও রুট পাশাপাশি দেখুন। আপনার যাত্রার জন্য সবচেয়ে সুবিধাজনক বিকল্পটি বেছে নিন।",
-        step_compare_cta: "সব বাস দেখুন",
-        step_compare_chip1: "সেমি-সিটিং",
-        step_compare_chip2: "এসি",
-        step_compare_chip3: "সাধারণ",
+        //Step Two
+        "step_compare_title": "বিকল্পগুলো তুলনা করুন",
+        "step_compare_text": "বাস সার্ভিস, স্টপ ও রুট পাশাপাশি দেখুন। আপনার যাত্রার জন্য সবচেয়ে সুবিধাজনক বিকল্পটি বেছে নিন।",
+        "step_compare_cta": "সব বাস দেখুন",
+        "step_compare_chip1": "সেমি-সিটিং",
+        "step_compare_chip2": "এসি",
+        "step_compare_chip3": "সাধারণ",
 
-        step_hubs_title: "হাব স্টপ থেকে শুরু করুন",
-        step_hubs_text: "পল্টন, শাহবাগ, মিরপুর ১০, ফার্মগেটের মতো প্রধান ইন্টারচেঞ্জে কোন কোন বাস থামে তা এক নজরে দেখুন।",
-        step_hubs_cta: "হাব দেখুন",
-        step_hubs_chip1: "পল্টন",
-        step_hubs_chip2: "শাহবাগ",
-        step_hubs_chip3: "ফার্মগেট",
-        step_hubs_chip4: "এয়ারপোর্ট",
+        //Step Three
+        "step_hubs_title": "হাব স্টপ থেকে শুরু করুন",
+        "step_hubs_text": "পল্টন, শাহবাগ, মিরপুর ১০, ফার্মগেটের মতো প্রধান ইন্টারচেঞ্জে কোন কোন বাস থামে তা এক নজরে দেখুন।",
+        "step_hubs_cta": "হাব দেখুন",
+        "step_hubs_chip1": "পল্টন",
+        "step_hubs_chip2": "শাহবাগ",
+        "step_hubs_chip3": "ফার্মগেট",
+        "step_hubs_chip4": "এয়ারপোর্ট",
 
-        step_services_title: "সার্ভিস ধরন অনুযায়ী বেছে নিন",
-        step_services_text: "সেমি-সিটিং, সাধারণ, এসি, লোকাল বা সার্কুলার, পছন্দ অনুযায়ী ফিল্টার করে আপনার মতো বাস খুঁজে নিন।",
-        step_services_cta: "সার্ভিস দেখুন",
-        step_services_chip1: "এসি সার্ভিস",
-        step_services_chip2: "লোকাল",
-        step_services_chip3: "সার্কুলার",
+        //Step Three
+        "step_services_title": "সার্ভিস ধরন অনুযায়ী বেছে নিন",
+        "step_services_text": "সেমি-সিটিং, সাধারণ, এসি, লোকাল বা সার্কুলার, পছন্দ অনুযায়ী ফিল্টার করে আপনার মতো বাস খুঁজে নিন।",
+        "step_services_cta": "সার্ভিস দেখুন",
+        "step_services_chip1": "এসি সার্ভিস",
+        "step_services_chip2": "লোকাল",
+        "step_services_chip3": "সার্কুলার",
 
-        step_fare_title: "আনুমানিক ভাড়া জানুন",
-        step_fare_text: "প্রতিটি বাসে বিআরটিএ নির্ধারিত আনুমানিক ভাড়া দেখুন, যাতে যাত্রার আগেই খরচের ধারণা পান।",
-        step_fare_cta: "ভাড়া দেখুন",
-        step_fare_chip1: "৳১০ – ৳৪৫",
-        step_fare_chip2: "বিআরটিএ রেট",
-        step_fare_chip3: "স্বচ্ছ ভাড়া",
+        //Step Four
+        "step_fare_title": "আনুমানিক ভাড়া জানুন",
+        "step_fare_text": "প্রতিটি বাসে বিআরটিএ নির্ধারিত আনুমানিক ভাড়া দেখুন, যাতে যাত্রার আগেই খরচের ধারণা পান।",
+        "step_fare_cta": "ভাড়া দেখুন",
+        "step_fare_chip1": "৳১০ – ৳৪৫",
+        "step_fare_chip2": "বিআরটিএ রেট",
+        "step_fare_chip3": "স্বচ্ছ ভাড়া",
 
-        step_save_title: "সংরক্ষণ করুন এবং ভ্রমণ করুন",
-        step_save_text: "পছন্দের বাস সংরক্ষণ করুন, যাতে পরের বার দ্রুত খুঁজে পান এবং নিশ্চিন্তে যাত্রা করতে পারেন।",
-        step_save_cta: "সংরক্ষিত বাস",
-        step_save_chip1: "সংরক্ষণ",
-        step_save_chip2: "দ্রুত অ্যাক্সেস",
-        step_save_chip3: "ফ্রি",
+        //Step Five
+        "step_save_title": "সংরক্ষণ করুন এবং ভ্রমণ করুন",
+        "step_save_text": "পছন্দের বাস সংরক্ষণ করুন, যাতে পরের বার দ্রুত খুঁজে পান এবং নিশ্চিন্তে যাত্রা করতে পারেন।",
+        "step_save_cta": "সংরক্ষিত বাস",
+        "step_save_chip1": "সংরক্ষণ",
+        "step_save_chip2": "দ্রুত অ্যাক্সেস",
+        "step_save_chip3": "ফ্রি",
 
         //How It Works:
         "why_us_badge": "কেন ঢাকা বাস ফাইন্ডার",
@@ -371,7 +410,6 @@ const translations = {
         "Shortcut": "শর্টকাট",
         "Boarding": "যাত্রা শুরু করা",
 
-
         //Bus Stops:
         "Bus stop": "বাস স্টপ",
         "Bus stops": "বাস স্টপ",
@@ -383,19 +421,31 @@ const translations = {
         "Bus stoppage": "বাস স্টপেজ",
 
         //Faq:
-        "FAQ": "প্রায়শই জিজ্ঞাসিত প্রশ্ন",
-        "Good to know": "জানা ভালো",
-        "What the data does and doesn’t cover.": "ডেটা কি কভার করে এবং কি কভার করে না।",
-        "Does each bus run in both directions?": "প্রতিটি বাস কি উভয় দিকে চলে?",
-        "The route data lists every bus with a two-way arrow and has no one-way information, so routes are treated as running both ways. Check locally if a service is one-way.": "রুট ডেটা প্রতিটি বাসকে দুই-দিকের তীর দিয়ে তালিকাভুক্ত করে এবং এক-দিকের তথ্য নেই, তাই রুটগুলোকে উভয় দিকেই চলাচলকারী হিসেবে বিবেচনা করা হয়। একটি সার্ভিস এক-দিকের কিনা তা স্থানীয়ভাবে পরীক্ষা করুন।",
-        "How reliable are the fares?": "ভাড়া কতটা নির্ভরযোগ্য?",
-        "The route spreadsheet has no fares. Any fare shown is approximate and unverified, so confirm with the conductor.": "রুট স্প্রেডশীটে কোনো ভাড়া নেই। প্রদর্শিত যেকোনো ভাড়া আনুমানিক এবং যাচাই করা হয়নি, তাই কনডাক্টরের সঙ্গে নিশ্চিত করুন।",
-        "What does “direct” mean?": "“সরাসরি” মানে কি?",
-        "A direct result is a single bus that lists both of your stops. Journeys that need a change of bus are shown separately, with the transfer stop.": "একটি সরাসরি ফলাফল হল একটি একক বাস যা উভয় স্টপকে তালিকাভুক্ত করে। যাত্রাগুলো যা বাস পরিবর্তনের প্রয়োজন তা আলাদাভাবে দেখানো হয়, ট্রান্সফার স্টপ সহ।",
-        "Are schedules and travel times included?": "সূচি এবং ভ্রমণের সময় অন্তর্ভুক্ত আছে কি?",
-        "No. The data has stop sequences only, so there are no timetables, operating hours or travel-time estimates.": "না। ডেটাতে শুধুমাত্র স্টপ ক্রম রয়েছে, তাই কোনো সময়সূচি, কার্যকরী সময় বা ভ্রমণের সময়ের অনুমান নেই।",
-        "Why can’t I find my stop?": "কেন আমি আমার স্টপ খুঁজে পাচ্ছি না?",
-        "Only stops that appear in the route data can be searched. Try a nearby or better-known stop, or check the spelling.": "শুধুমাত্র সেই স্টপগুলো খুঁজে পাওয়া যায় যা রুট ডেটাতে উপস্থিত। কাছাকাছি বা আরও পরিচিত স্টপ চেষ্টা করুন, অথবা বানান পরীক্ষা করুন।",
+        "faq.badge": "সাধারণ জিজ্ঞাসা",
+        "faq.title": "জেনে রাখা ভালো",
+        "faq.subtitle": "রুট আছে, সময়সূচি নেই: বাকিটা জেনে নিন।",
+        "faq.disclaimer": "রুটের তথ্য কমিউনিটির সংকলিত একটি স্প্রেডশিট থেকে নেওয়া এবং পুরোনো হতে পারে। যাত্রার আগে স্থানীয়ভাবে যাচাই করে নিন।",
+
+        "faq.one.q": "দুটি স্টপেজের মধ্যে বাস কীভাবে খুঁজব?",
+        "faq.one.a": "আপনার শুরুর স্টপেজ ও গন্তব্য বেছে নিয়ে সার্চ করুন। সরাসরি বাস এবং বাস বদলাতে হয় এমন যাত্রাপথ আলাদাভাবে দেখানো হয়।",
+
+        "faq.two.q": "সরাসরি বাস না থাকলে কী করব?",
+        "faq.two.a": "বাস বদলাতে হয় এমন যাত্রাপথ আলাদাভাবে দেখানো হয়, সঙ্গে কোন স্টপেজে বাস বদলাতে হবে তা-ও জানানো হয়। দুটি বাসই ওই স্টপেজে থামে কি না, স্থানীয়ভাবে যাচাই করে নিন।",
+
+        "faq.three.q": "প্রতিটি বাস কি দুই দিকেই চলে?",
+        "faq.three.a": "রুটের ডেটায় প্রতিটি বাসকে দ্বিমুখী তীর দিয়ে দেখানো হয়েছে এবং একমুখী রুটের কোনো তথ্য নেই। তাই ধরে নেওয়া হয়েছে সব রুট দুই দিকেই চলে। কোনো সার্ভিস একমুখী হলে স্থানীয়ভাবে যাচাই করুন।",
+
+        "faq.four.q": "ভাড়ার তথ্য কতটা নির্ভরযোগ্য?",
+        "faq.four.a": "রুটের স্প্রেডশিটে কোনো ভাড়ার তথ্য নেই। দেখানো ভাড়া আনুমানিক ও যাচাই করা নয়, তাই কনডাক্টরের কাছ থেকে নিশ্চিত হয়ে নিন।",
+
+        "faq.five.q": "সময়সূচি ও যাত্রার সময় কি দেওয়া আছে?",
+        "faq.five.a": "না। ডেটায় শুধু স্টপেজের ক্রম আছে, তাই কোনো সময়সূচি, চলাচলের সময় বা যাত্রার সময়ের আনুমানিক হিসাব নেই।",
+
+        "faq.six.q": "আমার স্টপেজ খুঁজে পাচ্ছি না কেন?",
+        "faq.six.a": "রুটের ডেটায় যে স্টপেজগুলো আছে, শুধু সেগুলোই সার্চ করা যায়। কাছের বা বেশি পরিচিত কোনো স্টপেজ চেষ্টা করুন, অথবা বানান মিলিয়ে দেখুন।",
+
+        "faq.seven.q": "রুটের তথ্য কতটা হালনাগাদ?",
+        "faq.seven.a": "তথ্যটি কমিউনিটির সংকলিত স্প্রেডশিট থেকে নেওয়া, তাই সর্বশেষ আপডেটের পর রুট বদলে যেতে, নতুন যোগ হতে বা বন্ধ হয়ে যেতে পারে। যাত্রার আগে সবসময় স্থানীয়ভাবে যাচাই করে নিন।",
 
         //CTA Band:
         "Saved routes": "সংরক্ষিত রুট",

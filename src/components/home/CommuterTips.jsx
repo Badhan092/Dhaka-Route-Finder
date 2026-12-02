@@ -1,8 +1,8 @@
 import React from "react";
 import {Swiper, SwiperSlide} from "swiper/react";
 import {A11y} from "swiper/modules";
-import {ArrowLeft, ArrowRight} from "lucide-react";
 
+import {ArrowLeft, ArrowRight} from "lucide-react";
 import {DEFAULT_TIPS} from "@/data/commuter";
 
 import {useSliderState} from "@/utils/useSliderState";
@@ -26,7 +26,7 @@ import "swiper/css";
 const SLIDES_PER_VIEW = {
     base: 3.5,
     breakpoints: {
-        300: {slidesPerView: 2.5},
+        300: {slidesPerView: 1.5},
         640: {slidesPerView: 2.5},
         1024: {slidesPerView: 3.5},
     },

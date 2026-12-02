@@ -1,3 +1,4 @@
+import React from "react";
 import Head from "next/head";
 import {parseQuery} from "@/lib/busDirectory";
 import {filterBuses, paginate, getHomeData} from "@/lib/busUtils";
@@ -10,10 +11,11 @@ import HowItWorks from "@/components/home/HowItWorks";
 import ServiceTypes from "@/components/home/ServiceTypes";
 import HubStops from "@/components/hubs/HubStops";
 import Faq from "@/components/home/Faq";
-import CtaBand from "@/components/home/CtaBand";
 import CommuterTips from "@/components/home/CommuterTips";
 import BusSearchForm from "@/components/buses/BusSearchForm";
 import BusGrid from "@/components/buses/BusGrid";
+import CtaBand from "@/components/Layouts/CtaBand";
+
 
 export async function getServerSideProps({query}) {
 
