@@ -21,7 +21,7 @@ const HeroBanner = ({filteredCount}) => {
             className="
             relative
             isolate
-            mb-8
+            -mt-4 mb-8
             overflow-hidden
             rounded-2xl border border-emerald-900/15
             bg-gradient-to-br from-[#f8f3ea] via-[#f2ece3] to-emerald-50 p-6 text-emerald-950
