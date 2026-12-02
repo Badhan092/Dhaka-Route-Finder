@@ -16,7 +16,7 @@ const TipCard = ({t, fmt, tip, index}) => {
                 "flex flex-col justify-between " +
                 "h-full min-h-[340px]  " +
                 "overflow-hidden " +
-                "rounded-[32px] " +
+                "rounded-[16px] " +
                 "p-6",
                 commuter.card)}
         >

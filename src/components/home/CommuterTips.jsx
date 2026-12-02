@@ -83,7 +83,7 @@ const CommuterTips = ({tips = DEFAULT_TIPS,}) => {
                 modules={[A11y]}
                 className="mt-8 w-full"
                 grabCursor
-                spaceBetween={16}
+                spaceBetween={12}
                 slidesPerView={SLIDES_PER_VIEW.base}
                 breakpoints={SLIDES_PER_VIEW.breakpoints}
                 {...slider.handlers}

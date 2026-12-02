@@ -22,7 +22,9 @@ export default function RouteResults({ result, params }) {
           {" ➔ "}
           <span className="text-emerald-700">{to}</span>
         </h2>
-        <p className="mt-0.5 text-xs text-slate-500">Source routes run bidirectionally across Dhaka.</p>
+        <p className="mt-0.5 text-xs text-slate-500">
+            Source routes run bidirectionally across Dhaka.
+        </p>
       </header>
 
       {count > 0 ? (
