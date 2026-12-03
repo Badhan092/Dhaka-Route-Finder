@@ -192,6 +192,47 @@ const translations = {
 
         "faq.seven.q": "Why can’t I find my stop?",
         "faq.seven.a": "Only stops that appear in the route data can be searched. Try a nearby or better-known stop, or check the spelling.",
+
+
+        //Footer
+        "footer.title.before": "Every route, stop and fare",
+        "footer.title.after": "across the city.",
+        "footer.details": "The metropolitan commuter transit guide for getting around Dhaka without the guesswork.",
+        "footer.disclaimer" : "Data is sourced from Dhaka City transit records. Fares and stop sequences reflect BRTA and local\n" + "operator routes, and may change.",
+        "footer.copyright": "Built for Dhaka commuters.",
+        "footer.button.one": "Find a bus",
+        "footer.button.two": "Browse all routes",
+        "footer.report.text": "Spotted a wrong fare or missing stop?",
+        "footer.report.link": "Report an issue",
+
+
+        "footer.menu.one": "Explore",
+        "footer.menu.two": "Resources",
+        "footer.menu.three": "Popular areas",
+        "footer.menu.four": "Company",
+
+        "footer.label.one": "Find a bus",
+        "footer.label.two": "All routes",
+        "footer.label.three": "Fare calculator",
+        "footer.label.four": "Stops near me",
+
+        "footer.label.five": "How it works",
+        "footer.label.six": "Data sources",
+        "footer.label.seven": "FAQ",
+        "footer.label.eight": "Report an issue",
+
+        "footer.label.nine": "Mirpur",
+        "footer.label.ten": "Uttara",
+        "footer.label.eleven": "Motijheel",
+        "footer.label.twelve": "Gulshan",
+
+        "footer.label.thirteen": "About",
+        "footer.label.fourteen": "Contact",
+        "footer.label.fifteen": "Privacy",
+        "footer.label.sixteen": "Terms",
+
+
+
     },
     bn: {
         //Header:
@@ -410,15 +451,7 @@ const translations = {
         "Shortcut": "শর্টকাট",
         "Boarding": "যাত্রা শুরু করা",
 
-        //Bus Stops:
-        "Bus stop": "বাস স্টপ",
-        "Bus stops": "বাস স্টপ",
 
-        //Counters:
-        "Counters": "কাউন্টার",
-
-        //Stoppages:
-        "Bus stoppage": "বাস স্টপেজ",
 
         //Faq:
         "faq.badge": "সাধারণ জিজ্ঞাসা",
@@ -458,12 +491,47 @@ const translations = {
         "Browse all buses": "সব বাস দেখুন",
 
 
+        //Footer
+        "footer.title.before": "বাসের রুট থেকে ভাড়া",
+        "footer.title.after": "সব হাতের মুঠোয়!",
+        "footer.details": "ঢাকায় সহজে ও নির্ভুলভাবে যাতায়াতের জন্য আপনার নির্ভরযোগ্য গণপরিবহন নির্দেশিকা।",
+        "footer.disclaimer": "তথ্যগুলো ঢাকা শহরের গণপরিবহন রেকর্ড থেকে সংগ্রহ করা হয়েছে। ভাড়া ও স্টপেজের ক্রম বিআরটিএ এবং স্থানীয় বাস অপারেটরদের রুট অনুযায়ী নির্ধারিত, যা সময়ের সঙ্গে পরিবর্তিত হতে পারে।",
+        "footer.copyright": "ঢাকার যাত্রীদের কথা মাথায় রেখে তৈরি।",
+        "footer.button.one": "বাস খুঁজুন",
+        "footer.button.two": "সকল রুট দেখুন ",
+        "footer.report.text": "ভাড়ার ভুল তথ্য বা কোনো স্টপেজ বাদ পড়েছে?",
+        "footer.report.link": "সমস্যাটি জানান",
+
+        "footer.menu.one": "অনুসন্ধান",
+        "footer.menu.two": "তথ্যসূত্র",
+        "footer.menu.three": "জনপ্রিয় এলাকা",
+        "footer.menu.four": "আমাদের সম্পর্কে",
+
+        "footer.label.one": "বাস খুঁজুন",
+        "footer.label.two": "সকল বাস রুট",
+        "footer.label.three": "ভাড়া হিসাব করুন",
+        "footer.label.four": "কাছাকাছি বাস স্টপেজ",
+
+        "footer.label.five": "যেভাবে কাজ করে",
+        "footer.label.six": "তথ্যের উৎস",
+        "footer.label.seven": "সাধারণ জিজ্ঞাসা",
+        "footer.label.eight": "সমস্যা জানান",
+
+        "footer.label.nine": "মিরপুর",
+        "footer.label.ten": "উত্তরা",
+        "footer.label.eleven": "মতিঝিল",
+        "footer.label.twelve": "গুলশান",
+
+        "footer.label.thirteen": "পরিচিতি",
+        "footer.label.fourteen": "যোগাযোগ",
+        "footer.label.fifteen": "গোপনীয়তা নীতি",
+        "footer.label.sixteen": "ব্যবহারের শর্তাবলি",
+
+
         // Dhaka Locations:
         "Azimpur": "আজিমপুর",
         "Airport": "এয়ারপোর্ট",
-
         "Banani": "বনানী",
-
         "Dhanmondi": "ধানমন্ডি",
         "Dhanmondi 1": "ধানমন্ডি ১",
         "Dhanmondi 2": "ধানমন্ডি ২",
@@ -474,9 +542,7 @@ const translations = {
         "Dhanmondi 7": "ধানমন্ডি ৭",
         "Dhanmondi 8": "ধানমন্ডি ৮",
         "Dhanmondi 9": "ধানমন্ডি ৯",
-
         "Farmgate": "ফার্মগেট",
-
         "Gabtoli": "গাবতলী",
         "Gulshan": "গুলশান",
         "Gulshan 1": "গুলশান ১",
@@ -489,9 +555,7 @@ const translations = {
         "Gulshan 8": "গুলশান ৮",
         "Gulshan 9": "গুলশান ৯",
         "Gulistan": "গুলিস্তান",
-
         "Jatrabari": "যাত্রাবাড়ী",
-
         "Kazipara": "কাজীপাড়া",
         "Khilkhet": "খিলক্ষেত",
         "Khilgaon": "খিলগাঁও",
@@ -499,10 +563,9 @@ const translations = {
         "kalshi": "কালশী",
         "Kakoli": "কাকলী",
         "Kuril Bishwa Road": "কুড়িল বিশ্ব রোড",
-
         "Mohakhali": "মহাখালী",
         "Mohammadpur": "মোহাম্মদপুর",
-
+        "Mirpur": "মিরপুর",
         "Mirpur 10": "মিরপুর ১০",
         "Mirpur 11": "মিরপুর ১১",
         "Mirpur 12": "মিরপুর ১২",
@@ -518,20 +581,15 @@ const translations = {
         "Mirpur 7": "মিরপুর ৭",
         "Mirpur 8": "মিরপুর ৮",
         "Mirpur 9": "মিরপুর ৯",
-
         "Motijheel": "মতিঝিল",
-
         "Pallabi": "পল্লবী",
         "Paltan": "পল্টন",
-
         "Rampura": "রামপুরা",
-
         "Shyamoli": "শ্যামলী",
-        "Shahbag": "শাহবাগ",
+        "Shahbagh": "শাহবাগ",
         "Sadarghat": "সদরঘাট",
         "Savar": "সাভার",
         "Shantinagar": "শান্তিনগর",
-
         "Tejgaon": "তেজগাঁও",
         "Uttara": "উত্তরা",
 

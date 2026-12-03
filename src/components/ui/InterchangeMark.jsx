@@ -1,5 +1,5 @@
 import React from "react";
-import {cx} from "@/utils/cx";
+import {cx} from "@/lib/ui";
 
 const InterchangeMark = ({theme}) => (
     <svg viewBox="0 0 56 28" aria-hidden="true" className="h-7 w-14">

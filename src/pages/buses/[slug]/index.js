@@ -44,7 +44,7 @@ export async function getStaticProps({ params }) {
 
   const allBuses = await getBuses();
 
-  // Send only what the cards need.
+  // Send only what the Cards need.
   const related = getRelated(allBuses, bus, 4).map((r) => ({
     shared: r.shared,
     bus: { slug: r.bus.slug, name: r.bus.name, bn: r.bus.bn ?? null },

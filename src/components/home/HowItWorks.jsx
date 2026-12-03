@@ -3,10 +3,10 @@ import {useLanguage} from "@/context/LanguageContext";
 
 import {GRID_BACKGROUND_STYLE, WIDE_CARDS} from "@/data/styles";
 
-import RouteStopsCard from "@/components/cards/RouteStopsCard";
-import FareCard from "@/components/cards/FareCard";
-import LanguageCard from "@/components/cards/LanguageCard";
-import WideCard from "@/components/cards/WideCard";
+import RouteStopsCard from "@/components/Layouts/Cards/RouteStopsCard";
+import FareCard from "@/components/Layouts/Cards/FareCard";
+import LanguageCard from "@/components/Layouts/Cards/LanguageCard";
+import WideCard from "@/components/Layouts/Cards/WideCard";
 
 import SectionHeading from "@/components/howitwork/SectionHeading";
 import FooterNote from "@/components/howitwork/FooterNote";

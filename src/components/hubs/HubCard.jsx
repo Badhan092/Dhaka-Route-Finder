@@ -4,7 +4,7 @@ import Link from "next/link";
 
 import {HUB_CARD_BASE, HUB_THEMES} from "@/data/styles";
 
-import {cx} from "@/utils/cx";
+import {cx} from "@/lib/ui";
 import {useLanguage} from "@/context/LanguageContext";
 import {convertToBanglaNumber} from "@/utils/convertToBanglaNumber";
 
@@ -12,7 +12,7 @@ import InterchangeMark from "@/components/ui/InterchangeMark";
 import GhostNumeral from "@/components/ui/GhostNumeral";
 import SampleList from "@/components/ui/SampleList";
 
-import CardFooter from "@/components/cards/CardFooter";
+import CardFooter from "@/components/Layouts/Cards/CardFooter";
 import TransitStripe from "@/components/hubs/TransitStripe";
 
 

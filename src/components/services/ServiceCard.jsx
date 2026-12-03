@@ -3,7 +3,7 @@ import { ArrowUpRight, Bus } from "lucide-react";
 
 import { SERVICE_ICONS, SERVICE_CARD_BASE } from "@/data/styles";
 
-import { cx } from "@/utils/cx";
+import { cx } from "@/lib/ui";
 import UsageBar from "@/components/ui/UsageBar";
 
 const MIN_BAR_WIDTH = 8;

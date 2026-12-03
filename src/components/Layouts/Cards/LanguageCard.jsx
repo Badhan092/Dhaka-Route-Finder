@@ -3,7 +3,7 @@ import React from "react";
 import {Languages,} from "lucide-react";
 import { TONES,} from "@/data/styles";
 
-import BentoCard from "@/components/cards/BentoCard";
+import BentoCard from "@/components/Layouts/Cards/BentoCard";
 import IconBadge from "@/components/ui/IconBadge";
 
 

@@ -1,5 +1,5 @@
 import React from "react";
-import {cx} from "@/utils/cx"
+import {cx} from "@/lib/ui"
 
 const ProgressBar = ({fill, className = "w-full"}) => (
     <div

@@ -1,6 +1,6 @@
 import React from "react";
 import {HUB_STRIPE_COLORS} from "@/data/styles";
-import {cx} from "@/utils/cx";
+import {cx} from "@/lib/ui";
 
 const TransitStripe = () => (
     <div

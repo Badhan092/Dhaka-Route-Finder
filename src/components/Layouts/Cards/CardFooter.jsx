@@ -1,6 +1,6 @@
 import React from 'react';
 import {ArrowUpRight} from "lucide-react";
-import {cx} from '@/utils/cx'
+import {cx} from '@/lib/ui'
 
 const CardFooter = ({label, theme}) => {
     return (

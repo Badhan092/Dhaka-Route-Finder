@@ -4,7 +4,7 @@ import {Banknote} from "lucide-react";
 import {TONES} from "@/data/styles";
 
 import IconBadge from "@/components/ui/IconBadge";
-import BentoCard from "@/components/cards/BentoCard";
+import BentoCard from "@/components/Layouts/Cards/BentoCard";
 
 const FareCard = ({t}) => {
 

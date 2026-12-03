@@ -78,7 +78,7 @@ const CommuterTips = ({tips = DEFAULT_TIPS,}) => {
                 </div>
             </div>
 
-            {/* Slider cards */}
+            {/* Slider Cards */}
             <Swiper
                 modules={[A11y]}
                 className="mt-8 w-full"

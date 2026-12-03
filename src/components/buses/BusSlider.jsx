@@ -10,7 +10,7 @@ import BusCard from "@/components/buses/BusCard";
 
 /**
  * Swiper slider of bus tickets.
- * - 1.1 cards on mobile (next card peeks so it reads as swipeable), 2 on tablet, 3 on desktop
+ * - 1.1 Cards on mobile (next card peeks so it reads as swipeable), 2 on tablet, 3 on desktop
  * - Custom prev/next buttons that disable at the ends
  * - No autoplay (people are reading routes), keyboard + screen-reader support via A11y
  *

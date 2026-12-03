@@ -106,7 +106,9 @@ const BusDirectoryPage = ({
                 totalPages={totalPages}
                 filters={filters}
             />
+
             <Faq/>
+
             <CtaBand/>
         </>
     );

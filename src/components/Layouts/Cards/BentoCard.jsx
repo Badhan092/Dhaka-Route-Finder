@@ -1,6 +1,6 @@
 import React from "react";
 import {TONES} from "@/data/styles";
-import {cx} from "@/utils/cx"
+import {cx} from "@/lib/ui"
 
 
 const BentoCard = ({tone, className, children}) => {

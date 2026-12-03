@@ -1,6 +1,6 @@
 import React from "react";
 
-import {cx} from "@/utils/cx";
+import {cx} from "@/lib/ui";
 import {getInitial} from "@/utils/getInitial";
 
 const SampleList = ({samples, theme}) => (

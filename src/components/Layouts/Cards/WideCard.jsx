@@ -4,7 +4,7 @@ import {TONES,} from "@/data/styles";
 import Chip from "@/components/ui/Chip";
 import IconBadge from "@/components/ui/IconBadge"
 import CardText from "@/components/ui/CardText";
-import BentoCard from "@/components/cards/BentoCard";
+import BentoCard from "@/components/Layouts/Cards/BentoCard";
 
 
 const WideCard = ({card, t}) => {

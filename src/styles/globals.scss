@@ -84,3 +84,25 @@ html:lang(bn) body {
   z-index: 10;
   font-family: inherit; /* popups and labels follow the active font */
 }
+
+
+/* Footer */
+@keyframes dbf-drive {
+  from {
+    left: 7px;
+  }
+  to {
+    left: calc(100% - 7px);
+  }
+}
+
+.dbf-bus {
+  animation: dbf-drive 14s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dbf-bus {
+    animation: none;
+    left: 50%;
+  }
+}
