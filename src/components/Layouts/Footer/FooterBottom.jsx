@@ -13,7 +13,7 @@ const FooterBottom = ({t, year}) => {
             <div aria-hidden="true" className="pointer-events-none mt-6 select-none overflow-hidden">
                 <p
                     className="
-                    translate-y-[10%]
+                    translate-y-[15%]
                     bg-gradient-to-b from-white/25 to-transparent
                     bg-clip-text
                     text-center

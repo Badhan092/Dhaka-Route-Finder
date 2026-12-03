@@ -11,7 +11,7 @@ export default function FooterBackdrop() {
         <>
             {/* Background image: low opacity, desaturated, faded top and bottom */}
             <Layer
-                className="inset-0 bg-cover bg-center opacity-[0.09] grayscale [mask-image:linear-gradient(to_bottom,transparent,black_25%,black_70%,transparent)]"
+                className="inset-0 bg-cover bg-center opacity-[0.06] grayscale [mask-image:linear-gradient(to_bottom,transparent,black_25%,black_70%,transparent)]"
                 style={{backgroundImage: `url(${BG_IMAGE})`}}
             />
             {/* Grid, faded at the edges */}
