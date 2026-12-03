@@ -1,10 +1,42 @@
 
+import { Bookmark, Compass, Home, Search, } from 'lucide-react';
 
 
 
 
-
-
+//Header
+export const NAV_ITEMS = [
+    {
+        label: 'Home',
+        href: '/',
+        mobileIcon: Home, // desktop keeps the original (no icon)
+        hint: 'Start here',
+        isActive: (pathname) => pathname === '/',
+    },
+    {
+        label: 'Find a Bus',
+        href: '/routes',
+        icon: Search,
+        hint: 'Search by route or stop',
+        isActive: (pathname) => ['/routes', '/search'].includes(pathname),
+        hideLabelOnMobile: true,
+    },
+    {
+        label: 'Directory',
+        href: '/buses',
+        icon: Compass,
+        hint: 'Browse every bus',
+        isActive: (pathname) => pathname.startsWith('/buses'),
+    },
+    {
+        label: 'Saved',
+        href: '/saved',
+        icon: Bookmark,
+        hint: 'Your favourite routes',
+        isActive: (pathname) =>
+            pathname === '/saved' || pathname.startsWith('/saved/'),
+    },
+];
 
 
 

@@ -12,7 +12,19 @@ const RouteStopsCard = ({t}) => {
 
     return (
         <article
-            className="group relative overflow-hidden rounded-3xl bg-gradient-to-br from-emerald-900 via-emerald-800 to-teal-900 p-6 text-white shadow-xl shadow-emerald-900/20 sm:p-8 md:col-span-2 md:row-span-2">
+            className="
+            group
+            relative
+            overflow-hidden
+            rounded-3xl
+            bg-gradient-to-br from-emerald-900 via-emerald-800 to-teal-900 p-6
+            text-white
+            shadow-xl
+            shadow-emerald-900/20
+            sm:p-8
+            md:col-span-2
+            md:row-span-2"
+        >
             <div
                 aria-hidden="true"
                 className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-emerald-400/20 blur-3xl"
@@ -40,7 +52,16 @@ const RouteStopsCard = ({t}) => {
                 <ol className="relative mt-8 space-y-4 pl-6">
                     <span
                         aria-hidden="true"
-                        className="absolute bottom-2 left-[7px] top-2 w-px bg-gradient-to-b from-emerald-300 via-emerald-400/50 to-emerald-300/10"
+                        className="
+                        absolute
+                        bottom-2
+                        left-[7px]
+                        top-2
+                        w-px
+                        bg-gradient-to-b
+                        from-emerald-300
+                        via-emerald-400/50
+                        to-emerald-300/10"
                     />
                     {ROUTE_STOPS.map((stop, i) => {
                         const isEndpoint = i === 0 || i === lastIndex;

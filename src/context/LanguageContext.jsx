@@ -142,10 +142,11 @@ const translations = {
 
 
         //How It Works
-        "why_us_badge": "Why Dhaka Bus Finder",
-        "why_us_title": "Everything you need to",
-        "why_us_highlight": "ride with confidence",
-        "why_us_subtitle": "More than a route list: stops, fares, services and hubs in one place.",
+        "why-us.badge": "Why Dhaka Bus Finder",
+        "why-us.title": "Everything you need to",
+        "why-us.highlight": "ride with confidence",
+        "why-us.subtitle": "More than a route list: stops, fares, services and hubs in one place.",
+
         "why_stops_title": "Every stop, in order",
         "why_stops_desc": "See the full stop-by-stop path of any bus before you leave home.",
         "why_fare_title": "Estimated fare",
@@ -332,10 +333,11 @@ const translations = {
         "step_save_chip3": "ফ্রি",
 
         //How It Works:
-        "why_us_badge": "কেন ঢাকা বাস ফাইন্ডার",
-        "why_us_title": "আত্মবিশ্বাসে চলার জন্য",
-        "why_us_highlight": "যা যা দরকার",
-        "why_us_subtitle": "শুধু রুটের তালিকা নয়: স্টপ, ভাড়া, সার্ভিস ও হাব, সব এক জায়গায়।",
+        "why-us.badge": "কেন ঢাকা বাস ফাইন্ডার",
+        "why-us.title": "আত্মবিশ্বাসে চলার জন্য",
+        "why-us.highlight": "যা যা দরকার",
+        "why-us.subtitle": "শুধু রুটের তালিকা নয়: স্টপ, ভাড়া, সার্ভিস ও হাব, সব এক জায়গায়।",
+
         "why_stops_title": "প্রতিটি স্টপ, ক্রমানুসারে",
         "why_stops_desc": "বাড়ি থেকে বের হওয়ার আগেই যেকোনো বাসের পূর্ণ স্টপ-তালিকা দেখে নিন।",
         "why_fare_title": "আনুমানিক ভাড়া",
