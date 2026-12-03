@@ -25,7 +25,10 @@ const StatsStrip = ({
     const values = {busesCount, stopsCount, typesCount, longestStops};
 
     return (
-        <section aria-label="Dhaka bus network statistics" className="my-14 sm:mt-16">
+        <section
+            aria-label="Dhaka bus network statistics"
+            className="my-14 sm:mt-16"
+        >
 
             <StatsHeader t={t}/>
 

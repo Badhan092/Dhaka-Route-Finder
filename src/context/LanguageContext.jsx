@@ -20,11 +20,11 @@ const translations = {
         "hero.titleAfter": "with Ease",
         "hero.description": "From Mirpur to Motijheel, Uttara to Sadarghat, find reliable routes, counters, and stoppages across all local, semi-sitting, and AC services.",
 
-        //Network:
-        "network_intelligence": "Network intelligence",
-        "dhaka_at_a_glance": "Dhaka at a glance",
-        "discover_numbers": "Discover the numbers behind Dhaka's connected bus network.",
-        "dataset_overview": "Dataset overview",
+        //Stats:
+        "stats.badge": "Network intelligence",
+        "stats.title": "Dhaka at a glance",
+        "stats.details": "Discover the numbers behind Dhaka's connected bus network.",
+        "stats.overview": "Dataset overview",
 
         //Trip Planner:
         "trip.title": "Plan your trip",
@@ -56,10 +56,10 @@ const translations = {
 
 
         //Step
-        "step_badge": "Easy & Convenient",
-        "step_title": "Your Journey, Simplified",
-        "step_des": "Finding the right bus in Dhaka doesn't have to be complicated",
-        "step_label": "Step",
+        "step.badge": "Easy & Convenient",
+        "step.title": "Your Journey, Simplified",
+        "step.des": "Finding the right bus in Dhaka doesn't have to be complicated",
+        "step.label": "Step",
 
         //Step One
         "step_search_title": "Search your route",
@@ -167,6 +167,17 @@ const translations = {
         "circular": "Circular",
 
 
+        //CTA
+        "cta.badge": "Saved routes",
+        "cta.title": "Ride the same routes every day?",
+        "cta.details": "Save your regular trips and open them again in one tap.",
+        "cta.button.one": "Open saved routes",
+        "cta.button.two": "Browse all buses",
+        "cta.point.one": "No account needed",
+        "cta.point.two": "Saved in this browser",
+        "cta.point.three": "Open a trip in one tap",
+
+
         //FAQ:
         "faq.badge": "FAQ",
         "faq.title": "Good to know",
@@ -199,7 +210,7 @@ const translations = {
         "footer.title.before": "Every route, stop and fare",
         "footer.title.after": "across the city.",
         "footer.details": "The metropolitan commuter transit guide for getting around Dhaka without the guesswork.",
-        "footer.disclaimer" : "Data is sourced from Dhaka City transit records. Fares and stop sequences reflect BRTA and local\n" + "operator routes, and may change.",
+        "footer.disclaimer": "Data is sourced from Dhaka City transit records. Fares and stop sequences reflect BRTA and local\n" + "operator routes, and may change.",
         "footer.copyright": "Built for Dhaka commuters.",
         "footer.button.one": "Find a bus",
         "footer.button.two": "Browse all routes",
@@ -233,7 +244,6 @@ const translations = {
         "footer.label.sixteen": "Terms",
 
 
-
     },
     bn: {
         //Header:
@@ -255,10 +265,10 @@ const translations = {
         "Showing": "দেখানো হচ্ছে",
 
         //Homepage:
-        "network_intelligence": "নেটওয়ার্ক ইন্টেলিজেন্স",
-        "dhaka_at_a_glance": "ঢাকা এক দৃষ্টিতে",
-        "discover_numbers": "ঢাকার সংযুক্ত বাস নেটওয়ার্কের পিছনের সংখ্যা খুঁজুন।",
-        "dataset_overview": "ডেটাসেট ওভারভিউ",
+        "stats.badge": "নেটওয়ার্ক ইন্টেলিজেন্স",
+        "stats.title": "ঢাকা এক দৃষ্টিতে",
+        "stats.details": "ঢাকার সংযুক্ত বাস নেটওয়ার্কের পিছনের সংখ্যা খুঁজুন।",
+        "stats.overview": "ডেটাসেট ওভারভিউ",
 
         //Stats Strip:
         "Bus routes": "বাস রুট",
@@ -278,12 +288,12 @@ const translations = {
         "trip.popularTrips": "পপুলার যাত্রা",
 
         //Steps:
-        "step_badge": "সহজ ও সুবিধাজনক",
-        "step_title": "আপনার যাত্রা,সহজীকৃত",
-        "step_des": "ঢাকায় সঠিক বাস খুঁজে বের করা জটিল হতে হবে না।",
+        "step.badge": "সহজ ও সুবিধাজনক",
+        "step.label": "ধাপ",
+        "step.title": "আপনার যাত্রা,সহজীকৃত",
+        "step.des": "ঢাকায় সঠিক বাস খুঁজে বের করা জটিল হতে হবে না।",
 
         //Step One
-        "step_label": "ধাপ",
         "step_search_title": "আপনার রুট খুঁজুন",
         "step_search_text": "আপনি কোথা থেকে কোথায় যেতে চান তা লিখুন। আমরা ঢাকার বাস নেটওয়ার্ক থেকে মিলিয়ে সঠিক বাস বের করব।",
         "step_search_cta": "রুট খুঁজুন",
@@ -454,7 +464,6 @@ const translations = {
         "Boarding": "যাত্রা শুরু করা",
 
 
-
         //Faq:
         "faq.badge": "সাধারণ জিজ্ঞাসা",
         "faq.title": "জেনে রাখা ভালো",
@@ -482,15 +491,16 @@ const translations = {
         "faq.seven.q": "রুটের তথ্য কতটা হালনাগাদ?",
         "faq.seven.a": "তথ্যটি কমিউনিটির সংকলিত স্প্রেডশিট থেকে নেওয়া, তাই সর্বশেষ আপডেটের পর রুট বদলে যেতে, নতুন যোগ হতে বা বন্ধ হয়ে যেতে পারে। যাত্রার আগে সবসময় স্থানীয়ভাবে যাচাই করে নিন।",
 
+
         //CTA Band:
-        "Saved routes": "সংরক্ষিত রুট",
-        "Ride the same routes every day?": "প্রতিদিন একই রুটে যাতায়াত করেন?",
-        "Save your regular trips and open them again in one tap.": "আপনার নিয়মিত ট্রিপগুলো সংরক্ষণ করুন এবং এক ট্যাপেই আবার খুলুন।",
-        "No account needed": "অ্যাকাউন্টের প্রয়োজন নেই",
-        "Saved in this browser": "এই ব্রাউজারে সংরক্ষিত",
-        "Open a trip in one tap": "এক ট্যাপেই ট্রিপ খুলুন",
-        "Open saved routes": "সংরক্ষিত রুট খুলুন",
-        "Browse all buses": "সব বাস দেখুন",
+        "cta.badge": "সংরক্ষিত রুট",
+        "cta.title": "প্রতিদিন একই রুটে যাতায়াত করেন?",
+        "cta.details": "আপনার নিয়মিত ট্রিপগুলো সংরক্ষণ করুন এবং এক ট্যাপেই আবার খুলুন।",
+        "cta.button.one": "সংরক্ষিত রুট খুলুন",
+        "cta.button.two": "সব বাস দেখুন",
+        "cta.point.one" : "অ্যাকাউন্টের প্রয়োজন নেই",
+        "cta.point.two" : "এই ব্রাউজারে সংরক্ষিত",
+        "cta.point.three" : "এক ট্যাপেই ট্রিপ খুলুন",
 
 
         //Footer

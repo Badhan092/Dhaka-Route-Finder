@@ -70,7 +70,6 @@ const BusDirectoryPage = ({
                     content="Find Dhaka bus routes, browse all local, semi-sitting and AC services, and see the stops on each route."
                 />
             </Head>
-
             <HeroBanner
                 filteredCount={filteredCount}
                 busesCount={busesCount}
@@ -86,15 +85,10 @@ const BusDirectoryPage = ({
                 commutes={home.commutes}
             />
             <StickyStackedCards/>
-
             <HowItWorks/>
-
             <ServiceTypes types={home.types}/>
-
             <HubStops hubs={home.hubs}/>
-
             <CommuterTips/>
-
             <BusSearchForm
                 filters={filters}
                 stops={stops}
@@ -106,9 +100,7 @@ const BusDirectoryPage = ({
                 totalPages={totalPages}
                 filters={filters}
             />
-
             <Faq/>
-
             <CtaBand/>
         </>
     );

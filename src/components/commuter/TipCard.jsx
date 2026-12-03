@@ -1,6 +1,5 @@
 import React from "react";
-import {cx} from "@/lib/ui";
-import {pad} from "@/utils/pad";
+import {cx, pad} from "@/lib/ui";
 import {COMMUTER_TONES} from "@/data/styles";
 
 const TipCard = ({t, fmt, tip, index}) => {

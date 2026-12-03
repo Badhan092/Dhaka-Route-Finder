@@ -86,6 +86,27 @@ html:lang(bn) body {
 }
 
 
+/* CTA band */
+@keyframes cta-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cta-float {
+    animation: cta-float 7s ease-in-out infinite;
+  }
+}
+
+.cta-spotlight {
+  background: radial-gradient(520px circle at var(--mx, 50%) var(--my, 50%), rgba(52, 211, 153, 0.16), transparent 60%);
+}
+
+
 /* Footer */
 @keyframes dbf-drive {
   from {

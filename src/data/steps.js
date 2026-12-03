@@ -10,4 +10,3 @@ export const STEPS = [
 ];
 
 
-export const POINTS = ["No account needed", "Saved in this browser", "Open a trip in one tap",]

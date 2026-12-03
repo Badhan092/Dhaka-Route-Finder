@@ -29,9 +29,9 @@ const StickyStackedCards = ({steps = STEPS}) => {
 
             <SectionHead
                 id="how-to-use"
-                eyebrow={t("step_badge")}
-                title={t("step_title")}
-                subtitle={t("step_des")}
+                eyebrow={t("step.badge")}
+                title={t("step.title")}
+                subtitle={t("step.des")}
             />
 
             <div className="relative">

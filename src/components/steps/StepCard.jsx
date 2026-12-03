@@ -48,13 +48,13 @@ const StepCard = ({step, tone, number, t, innerRef}) => {
                     <div
                         className="
                         flex items-center justify-center
-                        w-20 h-6
+                        w-20 h-6 mb-2
                         border-2 border-white rounded-full
                         backdrop-blur
                         bg-[#ffffff78] shadow-sm"
                     >
                         <p className={'text-sm font-semibold text-slate-500 '}>
-                            {t("step_label")} {number}
+                            {t("step.label")} {number}
                         </p>
                     </div>
 

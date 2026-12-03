@@ -1,120 +1,126 @@
 import React from "react";
-import {useRouter} from "next/navigation";
-import {useLanguage} from "@/context/LanguageContext";
 import {Bookmark, Check, Compass} from "lucide-react";
-import {POINTS} from '@/data/steps'
+
+import {useLanguage} from "@/context/LanguageContext";
+import {handleMouseMove} from "@/utils/handleMouseMove";
+import {POINTS} from "@/data/layout";
+
+import CtaBackdrop from "@/components/cta/CtaBackdrop";
+import CtaButton from "@/components/cta/CtaButton";
+import CtaCardStack from "@/components/cta/CtaCardStack";
+
+const ACTIONS = [
+    {id: "saved", href: "/saved", labelKey: "cta.button.one", icon: Bookmark, variant: "primary", arrow: true},
+    {id: "browse", href: "/#all-buses", labelKey: "cta.button.two", icon: Compass, variant: "secondary"},
+];
 
 
 const CtaBand = () => {
 
     const {t} = useLanguage();
-    const router = useRouter();
-
-    const handleOpenSaved = () => {
-        router.push("/saved");
-    };
-
-    const handleBrowseAll = () => {
-        router.push("/#all-buses");
-    };
 
     return (
         <section
             aria-labelledby="cta"
+            onMouseMove={handleMouseMove}
             className="
+            group
             relative
+            isolate
             overflow-hidden
             mt-20
-            rounded-3xl
-            bg-gradient-to-br from-emerald-800 via-emerald-700 to-teal-600 p-8 sm:p-12
-            text-white
-            shadow-2xl shadow-emerald-900/20"
+            rounded-[1.2rem]
+            border border-white/10 bg-[#04130e] text-white
+            p-8 sm:p-12 lg:p-16"
         >
-            {/* Decorative background shapes */}
-            <div
-                className="pointer-events-none absolute -top-24 -right-20 w-72 h-72 rounded-full bg-white/10"
-                aria-hidden="true"
-            />
-            <div
-                className="pointer-events-none absolute -bottom-28 right-24 w-64 h-64 rounded-full bg-teal-300/20 blur-2xl"
-                aria-hidden="true"
-            />
-            <div
-                className="pointer-events-none absolute top-6 left-1/2 w-24 h-24 rounded-full border border-white/20"
-                aria-hidden="true"
-            />
+            <CtaBackdrop/>
 
-            <div className="relative grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-8 items-center">
+            <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-[1.4fr_1fr] lg:gap-10">
+                {/* Left: copy + actions */}
                 <div>
                     <span
                         className="
-                        inline-flex items-center gap-1.5
-                        text-[11px] font-bold uppercase tracking-widest
-                        bg-white/15 border border-white/20
-                        px-3 py-1
-                        rounded-full"
+                        inline-flex items-center gap-2
+                        rounded-full
+                        border
+                        border-emerald-300/25
+                        bg-emerald-300/10
+                        py-1 pl-2.5 pr-3.5
+                        text-sm
+                        font-medium
+                        text-emerald-200
+                        backdrop-blur"
                     >
-                        <Bookmark className="w-3.5 h-3.5" aria-hidden="true"/>
-                        {t("Saved routes")}
+                        <Bookmark className="h-3.5 w-3.5" aria-hidden="true"/>
+                        {t("cta.badge")}
                     </span>
 
-                    <h2 id="cta" className="mt-4 text-3xl sm:text-4xl font-extrabold tracking-tight">
-                        {t("Ride the same routes every day?")}
+                    <h2
+                        id="cta"
+                        className=
+                            "pt-6
+                            max-w-2xl
+                            bg-gradient-to-b
+                            from-white
+                            to-emerald-100/70
+                            bg-clip-text
+                            text-2xl
+                            font-semibold
+                            leading-[1.1]
+                            tracking-tight
+                            text-transparent
+                            text-balance
+                            sm:text-3xl
+                            lg:text-4xl"
+                    >
+                        {t("cta.title")}
                     </h2>
 
-                    <p className="mt-2 max-w-xl text-emerald-50/90">
-                        {t("Save your regular trips and open them again in one tap.")}
+                    <p className="pt-3 max-w-xl text-md leading-relaxed text-emerald-50/70">
+                        {t("cta.details")}
                     </p>
 
-                    <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-emerald-50">
+                    <ul className="pt-6 flex flex-wrap gap-2.5">
                         {POINTS.map((point) => (
-                            <li key={point} className="inline-flex items-center gap-1.5">
+                            <li key={point}
+                                className="
+                                inline-flex items-center gap-2
+                                rounded-full
+                                border
+                                border-white/10
+                                bg-white/5
+                                py-1.5
+                                pl-2
+                                pr-4
+                                text-sm
+                                text-emerald-50/90
+                                backdrop-blur">
+
                                 <span
-                                    className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-white/20">
-                                    <Check className="w-3 h-3" aria-hidden="true"/>
+                                    className="
+                                    inline-flex items-center justify-center
+                                    h-5 w-5
+                                    rounded-full
+                                    bg-emerald-300/20
+                                    text-emerald-300"
+                                >
+                                    <Check className="h-3 w-3" strokeWidth={3} aria-hidden="true"/>
                                 </span>
                                 {t(point)}
                             </li>
                         ))}
                     </ul>
+
+                    <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+                        {ACTIONS.map(({id, labelKey, ...props}) => (
+                            <CtaButton key={id} {...props}>
+                                {t(labelKey)}
+                            </CtaButton>
+                        ))}
+                    </div>
                 </div>
 
-                <div className="flex flex-col sm:flex-row lg:flex-col gap-3">
-                    <button
-                        type="button"
-                        onClick={handleOpenSaved}
-                        className="
-                        inline-flex items-center justify-center gap-2
-                        px-6 py-3
-                        rounded-2xl
-                        bg-white
-                        text-emerald-800 font-semibold shadow-lg
-                        hover:bg-emerald-50
-                        transition-colors
-                        cursor-pointer"
-                    >
-                        <Bookmark className="w-4 h-4" aria-hidden="true"/>
-                        {t("Open saved routes")}
-                    </button>
-
-                    <button
-                        type="button"
-                        onClick={handleBrowseAll}
-                        className="
-                        inline-flex items-center justify-center gap-2
-                        px-6 py-3
-                        rounded-2xl
-                        bg-white/10
-                        border border-white/25
-                        text-white font-semibold
-                        hover:bg-white/20
-                        transition-colors
-                        cursor-pointer"
-                    >
-                        <Compass className="w-4 h-4" aria-hidden="true"/>
-                        {t("Browse all buses")}
-                    </button>
-                </div>
+                <CtaCardStack/>
             </div>
         </section>
     );

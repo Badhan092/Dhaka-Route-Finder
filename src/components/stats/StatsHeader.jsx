@@ -12,17 +12,17 @@ const StatsHeader = ({t}) => (
                     <span className="relative h-2.5 w-2.5 rounded-full bg-emerald-500"/>
                 </div>
                 <div className="text-[10px] font-extrabold uppercase tracking-[0.2em] text-emerald-700">
-                    {t("network_intelligence")}
+                    {t("stats.badge")}
                 </div>
             </div>
 
             <h2 className="text-2xl font-black tracking-[-0.045em] text-slate-950 sm:text-3xl">
-                {t("dhaka_at_a_glance")}
+                {t("stats.title")}
                 <span className="text-emerald-500">.</span>
             </h2>
 
             <p className="mt-1.5 text-xs text-slate-500 sm:text-sm">
-                {t("discover_numbers")}
+                {t("stats.details")}
             </p>
         </div>
 
@@ -30,7 +30,7 @@ const StatsHeader = ({t}) => (
             className="hidden items-center gap-2 rounded-full border border-emerald-100 bg-white px-3.5 py-2 shadow-sm sm:flex">
             <Activity size={14} className="text-emerald-600"/>
             <span className="text-[10px] font-bold text-slate-600">
-                {t("dataset_overview")}
+                {t("stats.overview")}
             </span>
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-500"/>
         </div>

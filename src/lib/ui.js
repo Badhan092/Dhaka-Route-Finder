@@ -1,6 +1,9 @@
 //dynamic class names with spaces; falsy values are ignored.
 export const cx = (...classes) => classes.filter(Boolean).join(" ");
 
+//Padding
+export const pad = (n) => String(n).padStart(2, "0");
+
 //Dash
 const Dash = "repeating-linear-gradient(90deg, black 0 6px, transparent 6px 12px)";
 
@@ -32,7 +35,6 @@ export const dashMaskStyle = {
     WebkitMaskImage: "repeating-linear-gradient(90deg, #000 0 6px, transparent 6px 12px)",
     maskImage: "repeating-linear-gradient(90deg, #000 0 6px, transparent 6px 12px)",
 };
-
 
 
 //Align
