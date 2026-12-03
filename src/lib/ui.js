@@ -1,6 +1,9 @@
 //dynamic class names with spaces; falsy values are ignored.
 export const cx = (...classes) => classes.filter(Boolean).join(" ");
 
+//Dash
+const Dash = "repeating-linear-gradient(90deg, black 0 6px, transparent 6px 12px)";
+
 
 //Base Button
 export const baseButton = "inline-flex items-center rounded-md px-5 py-2.5 text-sm transition-colors motion-reduce:transition-none";
@@ -11,8 +14,26 @@ export const navBase = "flex h-12 w-12 items-center justify-center rounded-full 
 //Focus Ring
 export const focusRing = "focus-visible:outline-none " + "focus-visible:ring-2 " + "focus-visible:ring-emerald-400 " + "focus-visible:ring-offset-2 " + "focus-visible:ring-offset-slate-950";
 
-//Dashed Track
-export const dashedTrack = "[background-image:repeating-linear-gradient(90deg,rgba(255,255,255,0.28)_0_6px,transparent_6px_12px)]";
+
+//Dash Track
+export const dashedTrack = {
+    backgroundImage: "repeating-linear-gradient(90deg, rgba(255,255,255,0.45) 0 6px, transparent 6px 12px)",
+};
+
+//Dash Glow
+export const dashedGlow = {
+    backgroundImage: "linear-gradient(to right, rgba(52,211,153,0), rgba(52,211,153,0.9), rgba(52,211,153,0))",
+    WebkitMaskImage: Dash,
+    maskImage: Dash,
+};
+
+//DashMask
+export const dashMaskStyle = {
+    WebkitMaskImage: "repeating-linear-gradient(90deg, #000 0 6px, transparent 6px 12px)",
+    maskImage: "repeating-linear-gradient(90deg, #000 0 6px, transparent 6px 12px)",
+};
+
+
 
 //Align
 export const align = {

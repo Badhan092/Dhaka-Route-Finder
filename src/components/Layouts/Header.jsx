@@ -1,7 +1,7 @@
 'use client';
 import React from 'react';
 
-import { useRouter } from 'next/router';;
+import { useRouter } from 'next/router';
 import { useLanguage } from '@/context/LanguageContext';
 
 import Brand from '@/components/Layouts/Header/Brand';
