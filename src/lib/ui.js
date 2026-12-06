@@ -8,6 +8,18 @@ export const pad = (n) => String(n).padStart(2, "0");
 const Dash = "repeating-linear-gradient(90deg, black 0 6px, transparent 6px 12px)";
 
 
+//Header Navigation Menu
+export const getNavClassName = (isActive) => {
+
+    const base = 'inline-flex items-center gap-1.5 rounded-md px-3 py-2 text-sm transition-colors';
+    const state = isActive
+        ? 'bg-emerald-50 font-bold text-emerald-700'
+        : 'text-slate-600 hover:bg-slate-50 hover:text-emerald-600';
+
+    return `${base} ${state}`;
+};
+
+
 //Base Button
 export const baseButton = "inline-flex items-center rounded-md px-5 py-2.5 text-sm transition-colors motion-reduce:transition-none";
 
