@@ -21,7 +21,7 @@ const MenuButton = React.forwardRef(function MenuButton({open, onClick, label}, 
             group 
             relative 
             inline-flex shrink-0 items-center justify-center 
-            w-10 h-[35px]  
+            w-[35px] h-[35px]  
             bg-gradient-to-br from-emerald-500 to-emerald-600 
             transition-all 
             duration-300 
