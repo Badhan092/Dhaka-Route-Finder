@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 
 import BusImage from "./BusImage";
 import FareBadge from "../FareBadge";
-import SaveButton from "../SaveButton";
+import SaveButton from "../ui/SaveButton";
 import { useLanguage } from "@/context/LanguageContext";
 import { convertToBanglaNumber } from "@/utils/convertToBanglaNumber";
 

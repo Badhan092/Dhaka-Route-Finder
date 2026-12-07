@@ -6,7 +6,7 @@ import RouteMap from "@/components/routes/RouteMap";
 import RouteTimeline from "@/components/routes/RouteTimeline";
 import StopSegment from "@/components/StopSegment";
 import BusImage from "@/components/buses/BusImage";
-import SaveButton from "@/components/SaveButton";
+import SaveButton from "@/components/ui/SaveButton";
 
 import {
   ChevronRight,

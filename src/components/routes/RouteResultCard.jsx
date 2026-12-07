@@ -7,7 +7,7 @@ import { calculateEstimatedFare } from '@/lib/routeMatching';
 
 import FareBadge from '@/components/FareBadge';
 import RouteTimeline from '@/components/routes/RouteTimeline';
-import SaveButton from '@/components/SaveButton';
+import SaveButton from '@/components/ui/SaveButton';
 
 
 const RouteResultCard = ({ bus, seg, from, to }) => {

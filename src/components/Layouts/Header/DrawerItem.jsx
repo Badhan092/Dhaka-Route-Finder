@@ -2,7 +2,6 @@ import React from "react";
 import Link from 'next/link';
 
 
-
 const DrawerItem = ({item, index, open, pathname, onClose, t}) => {
 
     const {label, href, icon, mobileIcon, hint, isActive} = item;

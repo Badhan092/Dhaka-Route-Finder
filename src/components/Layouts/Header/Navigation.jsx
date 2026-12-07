@@ -49,7 +49,6 @@ const Navigation = ({pathname, t, actions = null}) => {
                 />
             </div>
 
-
             {mounted &&
                 createPortal(
                     <MobileDrawer
