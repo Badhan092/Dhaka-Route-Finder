@@ -78,7 +78,7 @@ const MobileDrawer = ({open, onClose, pathname, t}) => {
 
                 {/* Top bar */}
                 <div className="relative flex items-center justify-between px-6 pb-2 pt-5">
-                    <p className="text-base font-bold text-slate-900">{t('Where to?')}</p>
+                    <p className="text-base font-bold text-slate-900">{t('mobile.drawer.header')}</p>
                     <button
                         ref={closeRef}
                         type="button"
@@ -138,7 +138,7 @@ const MobileDrawer = ({open, onClose, pathname, t}) => {
 
                 {/* Footer */}
                 <div className="relative border-t border-slate-100 px-6 py-5 text-sm text-slate-500">
-                    {t('Know your route before you leave.')}
+                    {t('mobile.drawer.footer')}
                 </div>
             </aside>
         </div>

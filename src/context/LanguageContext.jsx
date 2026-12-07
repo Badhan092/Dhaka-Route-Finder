@@ -7,6 +7,11 @@ const SUPPORTED_LANGUAGES = ["en", "bn"];
 const translations = {
 
     en: {
+
+        //Navigation
+        "mobile.drawer.header": "Where to?",
+        "mobile.drawer.footer": "Know your route before you leave.",
+
         //Header:
         "Dhaka Bus Finder": "Dhaka Bus Finder",
         "Home": "Home",
@@ -246,6 +251,11 @@ const translations = {
 
     },
     bn: {
+
+        //Navigation
+        "mobile.drawer.footer": "যাত্রার আগে জেনে নিন আপনার পথ।",
+        "mobile.drawer.header": "কোথায় যাবেন? ",
+
         //Header:
         "Dhaka Bus Finder": "ঢাকা বাস ফাইন্ডার",
         "Home": "হোম",

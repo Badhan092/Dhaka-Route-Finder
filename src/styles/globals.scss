@@ -1,4 +1,5 @@
-@import "./variables.scss";
+@import "variables.scss";
+@import "animations.scss";
 
 @tailwind base;
 @tailwind components;
@@ -76,51 +77,88 @@ html:lang(bn) body {
   }
 }
 
-/* Leaflet map */
+
+
+/* ---------- HeroBanner ---------- */
+
+/* Fine dot grid, fades out toward the bus */
+.dots {
+  background-image: radial-gradient(rgba(6, 78, 59, 0.22) 1px, transparent 1px);
+  background-size: 18px 18px;
+  mask-image: linear-gradient(100deg, #000 0%, transparent 55%);
+}
+
+/* Glass dock: full width on mobile, shrink-to-fit from sm and up */
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 2rem;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 10px 20px -12px rgb(6 78 59 / 9%);
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+}
+
+.stat-card > * + * {
+  border-top: 1px solid rgba(6, 78, 59, 0.1);
+}
+
+.segment {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1.25rem;
+}
+
+.bus-icon {
+  transform-origin: 50% 88%;
+  will-change: scale, translate;
+  animation: bus-drive 4.5s ease-in-out infinite alternate;
+}
+
 .leaflet-container {
   width: 100%;
   height: 100%;
   border-radius: 0.75rem;
   z-index: 10;
-  font-family: inherit; /* popups and labels follow the active font */
-}
-
-
-/* CTA band */
-@keyframes cta-float {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-10px);
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .cta-float {
-    animation: cta-float 7s ease-in-out infinite;
-  }
+  font-family: inherit;
 }
 
 .cta-spotlight {
   background: radial-gradient(520px circle at var(--mx, 50%) var(--my, 50%), rgba(52, 211, 153, 0.16), transparent 60%);
 }
 
-
-/* Footer */
-@keyframes dbf-drive {
-  from {
-    left: 7px;
-  }
-  to {
-    left: calc(100% - 7px);
-  }
-}
-
 .dbf-bus {
   animation: dbf-drive 14s ease-in-out infinite alternate;
 }
 
+
+//Media Query
+
+@media (min-width: 640px) {
+  .stat-card {
+    display: inline-flex;
+    flex-direction: row;
+    width: auto;
+  }
+
+  .stat-card > * + * {
+    border-top: 0;
+    border-left: 1px solid rgba(6, 78, 59, 0.1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hb-bus { animation: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cta-float {
+    animation: cta-float 7s ease-in-out infinite;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .dbf-bus {
     animation: none;
