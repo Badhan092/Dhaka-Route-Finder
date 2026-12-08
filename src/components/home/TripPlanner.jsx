@@ -23,10 +23,10 @@ const STOPS_LIST_ID = "trip-stops";
 const styles = {
     section: [
         "relative isolate my-14 overflow-hidden",
-        "rounded-[16px] border border-[#B9D5E8]/60",
+        "rounded-[12px] border border-[#B9D5E8]/60",
         "bg-gradient-to-br from-[#183653] via-[#245477] to-[#4789A5]",
         "shadow-[0_18px_45px_-18px_rgba(30,64,100,0.30)]",
-        "sm:mt-12 sm:rounded-[30px]",
+        "sm:mt-12 sm:rounded-2xl",
     ].join(" "),
 
 
