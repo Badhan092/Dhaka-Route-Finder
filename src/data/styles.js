@@ -87,6 +87,39 @@ export const STEP_TONES = {
 };
 
 
+//Trip Planner
+export const TripPlanner_STYLES = {
+    section: [
+        "relative isolate my-14 overflow-hidden",
+        "rounded-[12px] border border-[#B9D5E8]/60",
+        "bg-gradient-to-br from-[#183653] via-[#245477] to-[#4789A5]",
+        "shadow-[0_18px_45px_-18px_rgba(30,64,100,0.30)]",
+        "sm:mt-12 sm:rounded-2xl",
+    ].join(" "),
+
+
+    label: [
+        "mb-2 flex items-center gap-2",
+        "text-[10px] font-extrabold uppercase tracking-[0.13em] text-white/85",
+    ].join(" "),
+
+    submitButton: [
+        "group flex h-[54px] w-full items-center justify-center gap-2.5",
+        "rounded-xl px-6",
+        "bg-gradient-to-r from-emerald-400 to-teal-400",
+        "text-sm font-extrabold text-[#103B46]",
+        "shadow-[0_8px_20px_rgba(20,184,166,0.20)]",
+        "transition-all duration-300",
+        "hover:-translate-y-0.5 hover:from-emerald-300 hover:to-teal-300",
+        "disabled:translate-y-0 disabled:cursor-not-allowed",
+        "disabled:from-slate-300 disabled:to-slate-300",
+        "disabled:text-slate-500 disabled:shadow-none",
+    ].join(" "),
+
+
+};
+
+
 //HowItWorks
 const HUBS = ["Paltan", "Shahbag", "Mirpur 10", "Farmgate", "Airport"];
 const SERVICE_CHIPS = ["semi_sitting", "general", "ac_service", "local_service", "circular"];

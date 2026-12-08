@@ -2,6 +2,7 @@ import {useState} from "react";
 
 import {useLanguage} from "@/context/LanguageContext";
 import {ArrowRight, CircleDot, Flag, Search,} from "lucide-react";
+import {TripPlanner_STYLES} from "@/data/styles";
 
 import BackgroundImage from "@/components/ui/BackgroundImage";
 import GlowBlobs from "@/components/ui/GlowBlobs";
@@ -13,6 +14,8 @@ import PopularTrips from "@/components/trips/PopularTrips";
 import TripHeader from "@/components/trips/TripHeader";
 
 
+
+
 const ROUTES_PATH = "/routes";
 const STOPS_LIST_ID = "trip-stops";
 
@@ -20,36 +23,7 @@ const STOPS_LIST_ID = "trip-stops";
 /** -------------------------------
  * Shared class names
  * --------------------------------- **/
-const styles = {
-    section: [
-        "relative isolate my-14 overflow-hidden",
-        "rounded-[12px] border border-[#B9D5E8]/60",
-        "bg-gradient-to-br from-[#183653] via-[#245477] to-[#4789A5]",
-        "shadow-[0_18px_45px_-18px_rgba(30,64,100,0.30)]",
-        "sm:mt-12 sm:rounded-2xl",
-    ].join(" "),
 
-
-    label: [
-        "mb-2 flex items-center gap-2",
-        "text-[10px] font-extrabold uppercase tracking-[0.13em] text-white/85",
-    ].join(" "),
-
-    submitButton: [
-        "group flex h-[54px] w-full items-center justify-center gap-2.5",
-        "rounded-xl px-6",
-        "bg-gradient-to-r from-emerald-400 to-teal-400",
-        "text-sm font-extrabold text-[#103B46]",
-        "shadow-[0_8px_20px_rgba(20,184,166,0.20)]",
-        "transition-all duration-300",
-        "hover:-translate-y-0.5 hover:from-emerald-300 hover:to-teal-300",
-        "disabled:translate-y-0 disabled:cursor-not-allowed",
-        "disabled:from-slate-300 disabled:to-slate-300",
-        "disabled:text-slate-500 disabled:shadow-none",
-    ].join(" "),
-
-
-};
 
 const TripPlanner = ({stops = [], commutes = []}) => {
 
@@ -69,7 +43,7 @@ const TripPlanner = ({stops = [], commutes = []}) => {
     return (
         <section
             aria-labelledby="trip"
-            className={styles.section}
+            className={TripPlanner_STYLES.section}
         >
             <BackgroundImage/>
             <GlowBlobs/>
@@ -118,7 +92,7 @@ const TripPlanner = ({stops = [], commutes = []}) => {
                     <button
                         type="submit"
                         disabled={!isReady}
-                        className={styles.submitButton}
+                        className={TripPlanner_STYLES.submitButton}
                     >
                         <Search size={18}/>
                         {t("trip.findBuses")}
